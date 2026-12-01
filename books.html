@@ -8,6 +8,8 @@
 
   <title>Books • Mansour Press</title>
 
+  <meta name="description" content="Discover the Little Light, Little Lamb collection by S. C. Mansour. Beautifully illustrated Christian children's books that plant seeds of faith in little hearts.">
+
   <link rel="stylesheet" href="style.css">
 
   <style>
@@ -43,7 +45,7 @@
     .published-book-cover {
       display: block;
       width: 100%;
-      height: 300px;
+      height: 320px;
       object-fit: contain;
       border-radius: 14px;
       margin: 16px auto;
@@ -57,10 +59,10 @@
     }
 
     .hardcover-note {
-      font-size: 0.85rem;
+      font-size: 0.9rem;
       font-style: italic;
-      opacity: 0.8;
-      margin-top: 14px;
+      color: #3A7C92;
+      margin: 10px 0;
     }
 
     /* RELEASE PHOTO GALLERY */
@@ -72,7 +74,7 @@
       width: 100%;
       max-width: 900px;
       margin: 22px auto;
-      align-items: start;
+      align-items: center;
     }
 
     .release-photo {
@@ -99,16 +101,15 @@
     }
 
     .amazon-buy-button,
-    .ingram-buy-button,
     .barnes-buy-button {
       display: inline-block;
       width: 100%;
-      max-width: 260px;
+      max-width: 290px;
       padding: 12px 18px;
       border-radius: 999px;
       font-size: 0.95rem;
       font-weight: 600;
-      line-height: 1.2;
+      line-height: 1.3;
       text-align: center;
       text-decoration: none;
       box-sizing: border-box;
@@ -121,7 +122,6 @@
       border: 1px solid rgba(31, 53, 87, 0.2);
     }
 
-    .ingram-buy-button,
     .barnes-buy-button {
       background: #3A7C92;
       color: #ffffff;
@@ -130,11 +130,9 @@
 
     .amazon-buy-button:hover,
     .amazon-buy-button:focus,
-    .ingram-buy-button:hover,
-    .ingram-buy-button:focus,
     .barnes-buy-button:hover,
     .barnes-buy-button:focus {
-      transform: translateY(-1px);
+      transform: translateY(-2px);
       text-decoration: none;
     }
 
@@ -167,9 +165,8 @@
       }
 
       .amazon-buy-button,
-      .ingram-buy-button,
       .barnes-buy-button {
-        max-width: 260px;
+        max-width: 290px;
       }
 
     }
@@ -252,7 +249,7 @@
             </div>
 
             <p class="availability-label">
-              Available Now
+              Available in Hardcover &amp; Paperback
             </p>
 
             <img
@@ -262,7 +259,8 @@
             >
 
             <p class="book-description">
-              Ending each day with peace, prayer, and the comfort of God's loving care.
+              Ending each day with peace, prayer, and the comfort
+              of God's loving care.
             </p>
 
             <div class="purchase-buttons">
@@ -277,12 +275,12 @@
               </a>
 
               <a
-                class="ingram-buy-button"
-                href="https://shop.ingramspark.com/b/084?params=ZBjsSFeSg9ZJX4fjn4eawjmozPcK9yo535EBC9m29sL"
+                class="barnes-buy-button"
+                href="https://www.barnesandnoble.com/w/good-night-little-lamb-sabrina-c-mansour/1151125403?ean=9798234110640"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Buy Hardcover
+                Buy Hardcover on Barnes &amp; Noble
               </a>
 
             </div>
@@ -327,11 +325,11 @@
                 Buy Paperback on Amazon
               </a>
 
-              <!-- Add hardcover purchase button here when available. -->
-
               <p class="hardcover-note">
                 Hardcover coming soon!
               </p>
+
+              <!-- Hardcover purchase link will be added here. -->
 
             </div>
 
@@ -341,7 +339,7 @@
 
       </section>
 
-      <!-- A LITTLE LOOK AT OUR BOOKS -->
+      <!-- RELEASE GALLERY -->
 
       <section class="card cloud">
 
@@ -350,8 +348,8 @@
         </h2>
 
         <p class="p" style="text-align: center;">
-          Beautifully illustrated stories created to plant seeds of faith
-          in the hearts of little ones.
+          Beautifully illustrated stories created to plant seeds
+          of faith in the hearts of little ones.
         </p>
 
         <div class="release-gallery">
@@ -360,12 +358,14 @@
             class="release-photo"
             src="good-night-little-lamb-available-now.png.PNG"
             alt="Good Night, Little Lamb available now"
+            loading="lazy"
           >
 
           <img
             class="release-photo"
             src="Good Morning.png"
             alt="Good Morning, Little Lamb"
+            loading="lazy"
           >
 
         </div>
@@ -528,6 +528,13 @@
   <footer class="footer">
     © 2026 Mansour Press — Made with wonder.
   </footer>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
+
 
   <script src="script.js"></script>
 
