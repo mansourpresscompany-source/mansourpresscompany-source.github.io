@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 
@@ -10,6 +11,57 @@
   <link rel="stylesheet" href="style.css">
 
   <style>
+
+    /* AVAILABLE BOOKS */
+
+    .published-books-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px;
+      align-items: stretch;
+      margin: 24px auto;
+    }
+
+    .published-books-grid .book-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      min-width: 0;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    .book-number {
+      font-size: 0.75rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #3A7C92;
+      margin-bottom: 12px;
+    }
+
+    .published-book-cover {
+      display: block;
+      width: 100%;
+      height: 300px;
+      object-fit: contain;
+      border-radius: 14px;
+      margin: 16px auto;
+      box-sizing: border-box;
+    }
+
+    .availability-label {
+      color: #3A7C92;
+      font-weight: 600;
+      margin: 8px 0;
+    }
+
+    .hardcover-note {
+      font-size: 0.85rem;
+      font-style: italic;
+      opacity: 0.8;
+      margin-top: 14px;
+    }
 
     /* RELEASE PHOTO GALLERY */
 
@@ -33,35 +85,26 @@
       box-sizing: border-box;
     }
 
-    /* BOOK TWO COVER */
-
-    .upcoming-book-cover {
-      display: block;
-      width: 100%;
-      max-width: 360px;
-      height: auto;
-      margin: 0 auto 18px;
-      border-radius: 14px;
-      object-fit: contain;
-      box-sizing: border-box;
-    }
-
     /* PURCHASE BUTTONS */
 
     .purchase-buttons {
       display: flex;
-      flex-wrap: wrap;
+      flex-direction: column;
       gap: 12px;
+      align-items: center;
       justify-content: center;
-      margin-top: 16px;
+      width: 100%;
+      margin-top: auto;
+      padding-top: 16px;
     }
 
     .amazon-buy-button,
-    .ingram-buy-button {
+    .ingram-buy-button,
+    .barnes-buy-button {
       display: inline-block;
-      width: auto;
+      width: 100%;
       max-width: 260px;
-      padding: 10px 18px;
+      padding: 12px 18px;
       border-radius: 999px;
       font-size: 0.95rem;
       font-weight: 600;
@@ -78,7 +121,8 @@
       border: 1px solid rgba(31, 53, 87, 0.2);
     }
 
-    .ingram-buy-button {
+    .ingram-buy-button,
+    .barnes-buy-button {
       background: #3A7C92;
       color: #ffffff;
       border: 1px solid #3A7C92;
@@ -87,7 +131,9 @@
     .amazon-buy-button:hover,
     .amazon-buy-button:focus,
     .ingram-buy-button:hover,
-    .ingram-buy-button:focus {
+    .ingram-buy-button:focus,
+    .barnes-buy-button:hover,
+    .barnes-buy-button:focus {
       transform: translateY(-1px);
       text-decoration: none;
     }
@@ -95,6 +141,20 @@
     /* MOBILE */
 
     @media (max-width: 700px) {
+
+      .published-books-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      .published-books-grid .book-card {
+        padding: 16px;
+      }
+
+      .published-book-cover {
+        height: 280px;
+        max-width: 300px;
+      }
 
       .release-gallery {
         grid-template-columns: 1fr;
@@ -106,19 +166,10 @@
         max-height: none;
       }
 
-      .upcoming-book-cover {
-        max-width: 300px;
-      }
-
-      .purchase-buttons {
-        flex-direction: column;
-        align-items: center;
-      }
-
       .amazon-buy-button,
-      .ingram-buy-button {
-        width: auto;
-        max-width: 240px;
+      .ingram-buy-button,
+      .barnes-buy-button {
+        max-width: 260px;
       }
 
     }
@@ -173,65 +224,149 @@
 
       </section>
 
-      <!-- FEATURED BOOK -->
+      <!-- AVAILABLE BOOKS -->
 
       <section class="card cloud featured-book-section">
 
-        <div class="book-card featured-book">
+        <h2 class="h2">
+          Stories for Little Hearts
+        </h2>
 
-          <div class="book-title">
-            Good Night, Little Lamb
-          </div>
+        <p class="p" style="text-align: center;">
+          From the first light of morning to the quiet moments before sleep,
+          help your little ones discover God's love in every part of their day.
+        </p>
 
-          <p class="book-sub">
-            Available Now
-          </p>
+        <div class="published-books-grid">
 
-          <p class="book-description">
-            Ending each day with peace, prayer, and the comfort of God's loving care.
-          </p>
+          <!-- BOOK ONE -->
 
-          <!-- RELEASE PHOTOS -->
+          <div class="book-card">
 
-          <div class="release-gallery">
+            <div class="book-number">
+              Book One
+            </div>
+
+            <div class="book-title">
+              Good Night, Little Lamb
+            </div>
+
+            <p class="availability-label">
+              Available Now
+            </p>
 
             <img
-              class="release-photo"
+              class="published-book-cover"
               src="good-night-little-lamb-available-hardcover-paperback.png.PNG"
               alt="Good Night, Little Lamb available in hardcover and paperback"
             >
 
+            <p class="book-description">
+              Ending each day with peace, prayer, and the comfort of God's loving care.
+            </p>
+
+            <div class="purchase-buttons">
+
+              <a
+                class="amazon-buy-button"
+                href="https://a.co/d/08yD9VXP"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Buy Paperback on Amazon
+              </a>
+
+              <a
+                class="ingram-buy-button"
+                href="https://shop.ingramspark.com/b/084?params=ZBjsSFeSg9ZJX4fjn4eawjmozPcK9yo535EBC9m29sL"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Buy Hardcover
+              </a>
+
+            </div>
+
+          </div>
+
+          <!-- BOOK TWO -->
+
+          <div class="book-card">
+
+            <div class="book-number">
+              Book Two
+            </div>
+
+            <div class="book-title">
+              Good Morning, Little Lamb
+            </div>
+
+            <p class="availability-label">
+              Available Now in Paperback
+            </p>
+
             <img
-              class="release-photo"
-              src="good-night-little-lamb-available-now.png.PNG"
-              alt="Good Night, Little Lamb available now"
+              class="published-book-cover"
+              src="Good Morning.png"
+              alt="Good Morning, Little Lamb book cover"
             >
+
+            <p class="book-description">
+              Welcoming each new day with joy, gratitude, and praise
+              to the One who made it.
+            </p>
+
+            <div class="purchase-buttons">
+
+              <a
+                class="amazon-buy-button"
+                href="https://a.co/d/05jht1sz"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Buy Paperback on Amazon
+              </a>
+
+              <!-- Add hardcover purchase button here when available. -->
+
+              <p class="hardcover-note">
+                Hardcover coming soon!
+              </p>
+
+            </div>
 
           </div>
 
-          <!-- PURCHASE BUTTONS -->
+        </div>
 
-          <div class="purchase-buttons">
+      </section>
 
-            <a
-              class="amazon-buy-button"
-              href="https://a.co/d/08yD9VXP"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Buy Paperback on Amazon
-            </a>
+      <!-- A LITTLE LOOK AT OUR BOOKS -->
 
-            <a
-              class="ingram-buy-button"
-              href="https://shop.ingramspark.com/b/084?params=ZBjsSFeSg9ZJX4fjn4eawjmozPcK9yo535EBC9m29sL"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Buy Hardcover on IngramSpark
-            </a>
+      <section class="card cloud">
 
-          </div>
+        <h2 class="h2">
+          Little Books, Eternal Truths
+        </h2>
+
+        <p class="p" style="text-align: center;">
+          Beautifully illustrated stories created to plant seeds of faith
+          in the hearts of little ones.
+        </p>
+
+        <div class="release-gallery">
+
+          <img
+            class="release-photo"
+            src="good-night-little-lamb-available-now.png.PNG"
+            alt="Good Night, Little Lamb available now"
+          >
+
+          <img
+            class="release-photo"
+            src="Good Morning.png"
+            alt="Good Morning, Little Lamb"
+          >
 
         </div>
 
@@ -251,35 +386,6 @@
 
         <div class="grid journey-grid">
 
-          <!-- BOOK TWO -->
-
-          <div class="book-card">
-
-            <img
-              class="upcoming-book-cover"
-              src="Good Morning.png"
-              alt="Good Morning, Little Lamb book cover"
-            >
-
-            <div class="book-title">
-              Good Morning, Little Lamb
-            </div>
-
-            <p class="book-sub">
-              Official Release Date: November 8, 2026
-            </p>
-
-            <p class="book-description">
-              Welcoming each new day with joy, gratitude, and praise
-              to the One who made it.
-            </p>
-
-            <p class="story-prayer">
-              A New Day of Wonder Is Almost Here!
-            </p>
-
-          </div>
-
           <!-- BOOK THREE -->
 
           <div class="book-card">
@@ -293,7 +399,8 @@
             </p>
 
             <p class="book-description">
-              Learning that prayer is simply talking with God throughout every moment of the day.
+              Learning that prayer is simply talking with God
+              throughout every moment of the day.
             </p>
 
             <p class="story-prayer">
@@ -315,7 +422,8 @@
             </p>
 
             <p class="book-description">
-              Discovering God's goodness in creation, family, friendships, and everyday blessings.
+              Discovering God's goodness in creation, family,
+              friendships, and everyday blessings.
             </p>
 
             <p class="story-prayer">
@@ -337,7 +445,8 @@
             </p>
 
             <p class="book-description">
-              Learning kindness, forgiveness, patience, compassion, and the joy of serving others.
+              Learning kindness, forgiveness, patience, compassion,
+              and the joy of serving others.
             </p>
 
             <p class="story-prayer">
@@ -359,8 +468,9 @@
             </p>
 
             <p class="book-description">
-              Inspired by Psalm 23, this gentle story teaches children to trust
-              Jesus wherever life leads, knowing the Good Shepherd is always with them.
+              Inspired by Psalm 23, this gentle story teaches children
+              to trust Jesus wherever life leads, knowing the Good
+              Shepherd is always with them.
             </p>
 
             <p class="story-prayer">
@@ -378,8 +488,9 @@
       <section class="card cloud">
 
         <p class="collection-closing">
-          Every story begins in prayer before it begins on paper. Thank you for
-          joining us as God writes this journey one page at a time.
+          Every story begins in prayer before it begins on paper.
+          Thank you for joining us as God writes this journey
+          one page at a time.
         </p>
 
       </section>
@@ -393,8 +504,8 @@
         </h2>
 
         <p class="p">
-          Join the Mansour Press launch list for release announcements, cover
-          reveals, and behind-the-scenes updates.
+          Join the Mansour Press launch list for release announcements,
+          cover reveals, and behind-the-scenes updates.
         </p>
 
         <p class="p launch-link">
