@@ -7,13 +7,11 @@
 
 <title>Mansour Press | Christian Publishing House</title>
 
-<meta name="description" content="Mansour Press is a Christian publishing house creating beautifully crafted books that inspire wonder, strengthen faith, and point readers toward the truth of God's Word.">
+<meta name="description" content="Mansour Press is an independent Christian publishing house devoted to faith-centered literature, illustration and creative partnerships rooted in truth, beauty and wonder.">
 
 <link rel="stylesheet" href="style.css" />
 
 <style>
-
-/* ANIMATED GOLD MANSOUR PRESS LOGO */
 
 .brand.brand-logo {
   display: flex;
@@ -41,14 +39,60 @@
   box-shadow: none;
 }
 
-/* HEADER SPACING */
-
 .topbar {
   padding-top: 0;
   gap: 14px;
 }
 
-/* MOBILE DISPLAY */
+.home-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 28px auto 12px;
+}
+
+.home-button {
+  display: inline-block;
+  padding: 14px 26px;
+  border-radius: 999px;
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
+  transition: transform .2s ease;
+}
+
+.home-button:hover {
+  transform: translateY(-2px);
+}
+
+.home-button:focus-visible {
+  outline: 3px solid #98702b;
+  outline-offset: 4px;
+}
+
+.home-books {
+  background: #182b49;
+  color: #fff;
+  border: 1px solid #182b49;
+}
+
+.home-publish {
+  background: linear-gradient(
+    135deg, #fbe7b7, #e4bd69
+  );
+  color: #182b49;
+  border: 1px solid #b9954e;
+}
+
+.home-devotion {
+  text-align: center;
+  font-style: italic;
+  color: #86672f;
+  font-size: 17px;
+  margin-top: 20px;
+}
 
 @media (max-width: 700px) {
 
@@ -61,22 +105,33 @@
     gap: 10px;
   }
 
+  .home-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .home-button {
+    width: min(100%, 280px);
+    box-sizing: border-box;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-button {
+    transition: none;
+  }
 }
 
 </style>
-
 </head>
 
 <body>
-
-<!-- ANIMATED CELESTIAL BACKGROUND -->
 
 <canvas id="sky" aria-hidden="true"></canvas>
 <canvas id="skyFx" aria-hidden="true"></canvas>
 
 <header class="topbar">
-
-<!-- ORIGINAL ANIMATED GOLD LOGO -->
 
 <a class="brand brand-logo"
    href="index.html"
@@ -99,8 +154,6 @@
 
 </a>
 
-<!-- EXISTING NAVIGATION -->
-
 <nav class="nav" aria-label="Primary">
 
 <a class="cloud-link" href="books.html">Books</a>
@@ -119,11 +172,9 @@
 
 </header>
 
-<!-- HOMEPAGE -->
-
 <main class="landing">
 
-<section class="hero-card" aria-label="Hero">
+<section class="hero-card" aria-label="Welcome to Mansour Press">
 
 <div class="kicker">
 
@@ -133,22 +184,45 @@ MAJESTIC WONDER · GENTLE TRUTH · STORYBOOK FAITH
 
 <h1 class="hero-title">
 
-Under Heaven’s sky,<br/>
-little hearts learn they are loved.
+Every story begins<br>with a seed.
 
 </h1>
 
 <p class="hero-copy">
 
-Mansour Press creates beautifully crafted books that
-inspire wonder, strengthen faith, and point readers
-toward the truth of God's Word.
-
-From children's stories to future works for readers
-of all ages, every book is created with the hope of
-reflecting God's beauty, truth, and enduring love.
+Mansour Press is an independent Christian publishing
+house devoted to creating beautifully crafted
+literature that inspires wonder, nurtures faith
+and reflects the enduring truth of God's Word.
 
 </p>
+
+<p class="hero-copy" style="margin-top:18px;">
+
+Through storytelling, illustration and meaningful
+creative partnerships, we seek to steward the
+gifts God has entrusted to us and plant seeds
+of faith in the hearts of generations to come.
+
+</p>
+
+<div class="home-actions">
+
+<a class="home-button home-books"
+   href="books.html">
+
+Explore Our Books
+
+</a>
+
+<a class="home-button home-publish"
+   href="mansour-press.html#publish-with-us">
+
+Publish With Us
+
+</a>
+
+</div>
 
 <a href="books.html"
    class="hero-star"
@@ -157,6 +231,12 @@ reflecting God's beauty, truth, and enduring love.
 ✦
 
 </a>
+
+<p class="home-devotion">
+
+To God be all the glory.
+
+</p>
 
 </section>
 
