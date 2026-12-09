@@ -1,41 +1,1113 @@
+
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Mansour Press • About</title>
+
+<title>Mansour Press | Christian Publishing & Illustration</title>
+
+<meta name="description" content="Mansour Press is an independent Christian publishing house offering faith-centered publishing, illustration and creative partnerships rooted in integrity, truth and wonder." />
+
+<link rel="canonical" href="https://mansourpress.com/mansour-press.html" />
 <link rel="stylesheet" href="style.css" />
+
+<style>
+
+.mp-intro {
+  text-align: center;
+  padding: 36px 22px !important;
+}
+
+.mp-logo {
+  display: block;
+  width: 100%;
+  max-width: 460px;
+  height: auto;
+  margin: 0 auto 24px;
+  border-radius: 16px;
+}
+
+.mp-star {
+  color: #ffd27a;
+  font-size: 36px;
+  text-align: center;
+  text-shadow: 0 0 18px rgba(255,210,122,.65);
+}
+
+.mp-kicker {
+  color: #886526;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-align: center;
+  line-height: 1.7;
+  margin: 14px 0;
+}
+
+.mp-title {
+  font-size: clamp(30px, 5vw, 48px);
+  font-weight: 500;
+  color: #182b49;
+  line-height: 1.2;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.mp-copy {
+  max-width: 740px;
+  margin: 0 auto;
+  line-height: 1.8;
+  font-size: 18px;
+  color: #34455d;
+}
+
+.mp-section {
+  padding: clamp(24px, 4vw, 38px) !important;
+  border: 1px solid rgba(255,210,122,.65);
+}
+
+.mp-section h2 {
+  color: #886526;
+  font-size: clamp(26px, 4vw, 34px);
+  font-weight: 500;
+  margin: 0 0 20px;
+}
+
+.mp-section h3 {
+  color: #182b49;
+  font-size: 23px;
+  margin: 0 0 12px;
+}
+
+.mp-section p,
+.mp-section li {
+  color: #34455d;
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+.mp-section p {
+  margin: 0 0 15px;
+}
+
+.mp-section a:not(.mp-button) {
+  color: #244b79;
+  overflow-wrap: anywhere;
+}
+
+.mp-grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 18px;
+}
+
+.mp-option {
+  background: rgba(255,255,255,.92);
+  border: 1px solid #dfd1b2;
+  border-radius: 20px;
+  padding: 24px;
+  min-width: 0;
+}
+
+.mp-option p {
+  font-size: 16px;
+}
+
+.mp-option p:last-child {
+  margin-bottom: 0;
+}
+
+.mp-small-star {
+  color: #a7823c;
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.mp-button {
+  display: inline-block;
+  background: #ffd27a;
+  border: 1px solid #b98d43;
+  color: #18243c;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 17px;
+  text-decoration: none;
+  text-align: center;
+  padding: 14px 26px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.mp-button:hover {
+  background: #ffe6b0;
+  transform: translateY(-1px);
+}
+
+.mp-quote {
+  color: #ffd27a;
+  font-size: 22px;
+  line-height: 1.7;
+  text-align: center;
+  font-style: italic;
+  padding: 26px 20px;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.mp-quote cite {
+  display: block;
+  color: #edf2fc;
+  font-size: 15px;
+  font-style: normal;
+  margin-top: 12px;
+}
+
+.mp-note {
+  font-size: 14px !important;
+  color: #526177 !important;
+}
+
+.mp-steps {
+  padding-left: 24px;
+}
+
+.mp-steps li {
+  padding: 12px 0;
+  border-bottom: 1px solid #dce3ed;
+}
+
+.mp-steps li:last-child {
+  border-bottom: none;
+}
+
+.mp-founder {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+}
+
+.mp-founder img {
+  width: 150px;
+  height: 150px;
+  border: 4px solid #dfc58a;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.mp-faq details {
+  border-bottom: 1px solid #dce3ed;
+  padding: 16px 0;
+}
+
+.mp-faq details:last-child {
+  border-bottom: none;
+}
+
+.mp-faq summary {
+  color: #182b49;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.mp-faq details p {
+  margin: 12px 0 0;
+}
+
+.mp-form {
+  display: grid;
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.mp-form label {
+  display: block;
+  font-weight: 600;
+  color: #182b49;
+  margin-bottom: 8px;
+}
+
+.mp-form input,
+.mp-form select,
+.mp-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  background: white;
+  color: #182b49;
+  padding: 13px;
+  border: 1px solid #aab5c5;
+  border-radius: 12px;
+  font: 16px system-ui, sans-serif;
+}
+
+.mp-form textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.mp-form .mp-button {
+  justify-self: start;
+}
+
+.mp-section a:focus-visible,
+.mp-section button:focus-visible,
+.mp-section input:focus-visible,
+.mp-section select:focus-visible,
+.mp-section textarea:focus-visible {
+  outline: 3px solid #986c24;
+  outline-offset: 3px;
+}
+
+.mp-divider {
+  height: 1px;
+  border: 0;
+  background: #d8c398;
+  margin: 30px 0;
+}
+
+@media (max-width: 650px) {
+
+  .mp-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mp-founder {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .mp-section {
+    border-radius: 22px;
+  }
+
+  .mp-intro {
+    padding: 25px 18px !important;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mp-button {
+    transition: none;
+  }
+}
+
+</style>
 </head>
+
 <body>
+
 <canvas id="sky" aria-hidden="true"></canvas>
 <canvas id="skyFx" aria-hidden="true"></canvas>
 
 <header class="topbar">
-<a class="brand" href="index.html"><span class="sparkle">✦</span><span class="title">Mansour Press</span></a>
+
+<a class="brand" href="index.html">
+  <span class="sparkle">✦</span>
+  <span class="title">Mansour Press</span>
+</a>
+
 <nav class="nav" aria-label="Primary">
-<a class="cloud-link" href="books.html">Books</a>
-<a class="cloud-link" href="discover.html">Discover</a>
-<a class="cloud-link" href="author.html">Author</a>
-<a class="cloud-link" href="contact.html">Contact</a>
-<a class="cloud-link" href="mansour-press.html">Mansour Press</a>
-<a class="cloud-link" href="wonderfully-made.html">Wonderfully Made</a>
+  <a class="cloud-link" href="books.html">Books</a>
+  <a class="cloud-link" href="discover.html">Discover</a>
+  <a class="cloud-link" href="author.html">Author</a>
+  <a class="cloud-link" href="contact.html">Contact</a>
+  <a class="cloud-link" href="mansour-press.html" aria-current="page">Mansour Press</a>
+  <a class="cloud-link" href="wonderfully-made.html">Wonderfully Made</a>
 </nav>
+
 </header>
 
 <main class="page">
+
 <div class="page-inner">
+
 <h1 class="page-title">Mansour Press</h1>
 
-<section class="card cloud">
-<img class="logo-big" src="logo.jpg" alt="Mansour Press logo" />
-<p class="p" style="text-align:center; margin-top: 10px;">
-Official home of gentle, faith-rooted children’s stories—written and illustrated with wonder.
-</p>
+<!-- ORIGINAL LOGO AND INTRODUCTION -->
+
+<section class="card cloud mp-intro">
+
+  <img class="mp-logo"
+       src="logo.jpg"
+       alt="Mansour Press official publishing logo" />
+
+  <div class="mp-kicker">
+    Majestic Wonder · Gentle Truth · Storybook Faith
+  </div>
+
+  <h2 class="mp-title">
+    Every story begins with a seed.
+  </h2>
+
+  <p class="mp-copy">
+    At Mansour Press, we believe storytelling is a gift
+    to be stewarded with faith, integrity and purpose.
+    We create and welcome beautifully crafted literature
+    that inspires wonder, strengthens faith and points
+    readers toward the truth of God's Word.
+  </p>
+
+  <p class="mp-copy" style="margin-top:18px;">
+    From the first handwritten words to the final printed
+    page, we are committed to honoring both the story
+    and the storyteller.
+  </p>
+
+  <div style="margin-top:28px;">
+    <a class="mp-button" href="#publish-with-us">
+      Publish With Us
+    </a>
+  </div>
+
 </section>
+
+<!-- CHRISTIAN MISSION -->
+
+<section class="card cloud mp-section">
+
+  <h2>Our Heart &amp; Mission</h2>
+
+  <p>
+    Mansour Press is an independent Christian publishing
+    house founded upon faith, prayer and a desire to
+    glorify God through literature and illustration.
+  </p>
+
+  <p>
+    Our journey begins with children's literature,
+    planting seeds of faith in little hearts through
+    imagination, beauty and biblical truth.
+  </p>
+
+  <p>
+    We believe stories can help children discover God's
+    love, marvel at His creation and understand that
+    they are uniquely and wonderfully made.
+  </p>
+
+  <p>
+    While not every book needs to retell a Bible story,
+    every work published under our imprint must align
+    with our Christian mission.
+  </p>
+
+  <p>
+    We welcome meaningful conversations with authors
+    who share a desire to encourage, uplift and inspire
+    through their creative gifts.
+  </p>
+
+</section>
+
+<!-- SCRIPTURE -->
+
+<div class="mp-quote">
+
+  <div class="mp-star" aria-hidden="true">✦</div>
+
+  “And whatsoever ye do, do it heartily,
+  as to the Lord, and not unto men.”
+
+  <cite>Colossians 3:23 · KJV</cite>
+
 </div>
+
+<!-- PUBLISHING AND CREATIVE SERVICES -->
+
+<section class="card cloud mp-section" id="publish-with-us">
+
+  <h2>Publish With Us</h2>
+
+  <p>
+    Every author and every story is different.
+    Mansour Press offers several ways to work together,
+    depending on your creative vision, goals and
+    the needs of your manuscript.
+  </p>
+
+  <div class="mp-grid">
+
+    <div class="mp-option">
+
+      <div class="mp-small-star" aria-hidden="true">✦</div>
+
+      <h3>Publishing</h3>
+
+      <p>
+        Publisher-funded partnerships may be offered
+        for selected manuscripts, with mutually agreed
+        royalty arrangements.
+      </p>
+
+      <p>
+        Authors may provide their own original,
+        commercially cleared illustrations.
+      </p>
+
+    </div>
+
+    <div class="mp-option">
+
+      <div class="mp-small-star" aria-hidden="true">✦</div>
+
+      <h3>Publishing &amp; Illustration</h3>
+
+      <p>
+        A collaborative approach to developing your
+        manuscript, creating illustrations and
+        preparing your book for publication.
+      </p>
+
+      <p>
+        Illustration may be publisher-funded or
+        separately commissioned for an agreed fee.
+      </p>
+
+    </div>
+
+    <div class="mp-option">
+
+      <div class="mp-small-star" aria-hidden="true">✦</div>
+
+      <h3>Illustration Services</h3>
+
+      <p>
+        Original visual storytelling through sketching,
+        watercolor, marker and mixed-media artwork.
+      </p>
+
+      <p>
+        We honor your creative vision while developing
+        distinctive characters, settings and imagery
+        that belong to your story.
+      </p>
+
+    </div>
+
+    <div class="mp-option">
+
+      <div class="mp-small-star" aria-hidden="true">✦</div>
+
+      <h3>Self-Publishing Assistance</h3>
+
+      <p>
+        Guidance with agreed editing, formatting,
+        book design and production tasks while
+        you remain your own publisher.
+      </p>
+
+      <p>
+        You retain control of your publishing
+        accounts, distribution and earnings.
+      </p>
+
+    </div>
+
+  </div>
+
+  <p class="mp-note" style="margin-top:22px;">
+    Every project is considered individually.
+    Paid creative services are optional and do not
+    guarantee acceptance for publication.
+    All fees, rights and responsibilities are agreed
+    upon in writing before work begins.
+  </p>
+
+</section>
+
+<!-- PRINTING AND DISTRIBUTION -->
+
+<section class="card cloud mp-section">
+
+  <h2>Bringing Your Book into the World</h2>
+
+  <p>
+    From choosing your book's dimensions to selecting
+    the paper, color and cover finish, we will guide
+    you through the available production options.
+  </p>
+
+  <div class="mp-grid">
+
+    <div class="mp-option">
+
+      <h3>Paperback</h3>
+
+      <p>
+        Through Amazon Kindle Direct Publishing (KDP),
+        we offer paperback publication with eligible
+        books available through Amazon's retail stores.
+      </p>
+
+      <p>
+        Authors may explore square, portrait or
+        landscape formats, color or black-and-white
+        interiors, and matte or glossy covers,
+        subject to available specifications.
+      </p>
+
+    </div>
+
+    <div class="mp-option">
+
+      <h3>Hardcover</h3>
+
+      <p>
+        Through IngramSpark, we offer hardcover
+        publication with eligible titles available
+        for ordering through participating bookstores,
+        libraries and online retailers.
+      </p>
+
+      <p>
+        Together, we select the appropriate dimensions,
+        paper, color quality and binding options
+        for your particular project.
+      </p>
+
+    </div>
+
+  </div>
+
+  <hr class="mp-divider">
+
+  <h3>Your Place at Mansour Press</h3>
+
+  <p>
+    Each book published under the Mansour Press imprint
+    receives a dedicated listing on our website,
+    including approved author information, book
+    details and purchase links when available.
+  </p>
+
+  <p>
+    Authors may choose paperback, hardcover or both,
+    subject to applicable production requirements.
+  </p>
+
+  <p class="mp-note">
+    Distribution availability does not guarantee
+    sales, reviews or physical bookstore placement.
+    Printing specifications and costs vary by project.
+  </p>
+
+</section>
+
+<!-- FAIR BUSINESS PRACTICES -->
+
+<section class="card cloud mp-section">
+
+  <h2>Our Commitment to One Another</h2>
+
+  <p>
+    At Mansour Press, we believe in the tried and true
+    principles of honesty, integrity, faithfulness
+    and honoring one's word.
+  </p>
+
+  <p>
+    Every manuscript entrusted to us represents
+    someone's imagination, time, heart and purpose.
+    We recognize the responsibility that comes with
+    that trust.
+  </p>
+
+  <p>
+    We strive to treat each author's work with the
+    same care and respect we would give our own,
+    and we ask our creative partners to approach
+    our relationship with that same integrity.
+  </p>
+
+  <ul>
+
+    <li>
+      Authors retain copyright ownership of
+      their original writing.
+    </li>
+
+    <li>
+      Publishing rights, illustration rights
+      and licensing terms are clearly defined.
+    </li>
+
+    <li>
+      All fees, royalty percentages and permitted
+      deductions are disclosed before agreements
+      are signed.
+    </li>
+
+    <li>
+      Authors receive title-specific distributor
+      reports, quarterly royalty statements and
+      transparent accounting of their earnings.
+    </li>
+
+    <li>
+      Authors have the opportunity to verify
+      their book's reported earnings.
+    </li>
+
+    <li>
+      Significant editorial changes and final
+      creative decisions are mutually approved.
+    </li>
+
+    <li>
+      Originality, third-party permissions and
+      relevant use of artificial intelligence
+      are disclosed honestly.
+    </li>
+
+    <li>
+      We approach disagreements with patience,
+      grace, good faith and a desire for fair resolution.
+    </li>
+
+  </ul>
+
+  <p>
+    Our written agreements are not intended to
+    replace trust. They are intended to preserve
+    it through clarity, accountability and mutual
+    understanding.
+  </p>
+
+  <p>
+    As a Christian publishing house, we desire
+    to honor God not only through the literature
+    we publish, but also through the manner in
+    which we conduct our business.
+  </p>
+
+</section>
+
+<div class="mp-quote">
+
+  <div class="mp-star" aria-hidden="true">✦</div>
+
+  “Therefore all things whatsoever ye would
+  that men should do to you, do ye even so to them.”
+
+  <cite>Matthew 7:12 · KJV</cite>
+
+</div>
+
+<!-- PUBLISHING PROCESS -->
+
+<section class="card cloud mp-section">
+
+  <h2>Your Publishing Journey</h2>
+
+  <ol class="mp-steps">
+
+    <li>
+      <strong>Begin with a conversation.</strong>
+      Tell us about your story, your inspiration
+      and your hopes for your book.
+      There is no obligation to proceed.
+    </li>
+
+    <li>
+      <strong>Manuscript review.</strong>
+      We consider your manuscript, creative direction,
+      artwork permissions and alignment with our
+      Christian publishing mission.
+    </li>
+
+    <li>
+      <strong>Choose your partnership.</strong>
+      We provide our Author Welcome &amp; Print Guide
+      and discuss a personalized proposal,
+      including printing preferences and financial terms.
+    </li>
+
+    <li>
+      <strong>Establish our agreement.</strong>
+      Together, we confirm the scope of work,
+      ownership, compensation and responsibilities
+      before production begins.
+    </li>
+
+    <li>
+      <strong>Create with purpose.</strong>
+      We begin the agreed editing, illustration,
+      formatting and design process, communicating
+      and collaborating along the way.
+    </li>
+
+    <li>
+      <strong>Approve your finished book.</strong>
+      Review your final manuscript, illustrations,
+      cover, layout and applicable print proofs
+      before publication.
+    </li>
+
+    <li>
+      <strong>Celebrate and continue.</strong>
+      For books published through Mansour Press,
+      our partnership continues through distribution,
+      agreed promotional support and transparent
+      royalty reporting.
+    </li>
+
+  </ol>
+
+</section>
+
+<!-- FOUNDER -->
+
+<section class="card cloud mp-section">
+
+  <div class="mp-founder">
+
+    <img src="author.jpg"
+         alt="Sabrina C. Mansour, author, illustrator and founder"
+         loading="lazy">
+
+    <div>
+
+      <div class="mp-kicker" style="text-align:left;margin-top:0;">
+        Meet Your Publisher
+      </div>
+
+      <h2>Sabrina C. Mansour</h2>
+
+      <p>
+        <strong>Author · Illustrator · Founder</strong>
+      </p>
+
+      <p>
+        Mansour Press was born out of obedience to
+        God's calling. What began as a story on my
+        heart became something greater through prayer,
+        creativity and trusting Him with each step.
+      </p>
+
+      <p>
+        As the author and illustrator of the
+        <em>Little Light, Little Lamb</em> collection,
+        I understand the dedication, patience and
+        personal investment that go into bringing
+        a story to life.
+      </p>
+
+      <p>
+        My artistic work includes original sketches
+        and watercolor illustrations, and I welcome
+        opportunities to explore other mediums
+        and creative approaches.
+      </p>
+
+      <p>
+        I believe excellence is an act of worship.
+        When entrusted with another author's story,
+        my desire is to care for it as I would my
+        own, prayerfully approaching each page
+        with creativity, integrity and purpose.
+      </p>
+
+      <p>
+        <a href="author.html">Read My Story</a>
+        &nbsp; · &nbsp;
+        <a href="books.html">Explore My Books</a>
+      </p>
+
+      <p><em>To God be all the glory.</em></p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FREQUENTLY ASKED QUESTIONS -->
+
+<section class="card cloud mp-section mp-faq">
+
+  <h2>Frequently Asked Questions</h2>
+
+  <details>
+
+    <summary>Do I need a completed manuscript?</summary>
+
+    <p>
+      You are welcome to contact us at any stage.
+      A completed manuscript and appropriate rights
+      clearances are required before publication.
+    </p>
+
+  </details>
+
+  <details>
+
+    <summary>Do I have to pay to be published?</summary>
+
+    <p>
+      There is no charge to inquire or be considered
+      for publication. Publisher-funded arrangements
+      may be offered for selected manuscripts.
+      Optional illustration and independent creative
+      services are priced separately.
+    </p>
+
+  </details>
+
+  <details>
+
+    <summary>Will I retain ownership of my writing?</summary>
+
+    <p>
+      Yes. Authors retain copyright ownership
+      of their original writing. Publishing licenses
+      and illustration rights are separately defined
+      in the applicable agreements.
+    </p>
+
+  </details>
+
+  <details>
+
+    <summary>Can I provide my own artwork?</summary>
+
+    <p>
+      Yes. Existing artwork must be suitable for
+      publication, original or appropriately licensed,
+      and approved during our production and
+      originality review.
+    </p>
+
+  </details>
+
+  <details>
+
+    <summary>How will I know what my book earns?</summary>
+
+    <p>
+      Mansour Press provides published authors with
+      title-specific distributor reports and
+      quarterly royalty statements. Your agreement
+      establishes your royalty percentage,
+      permitted deductions and payment schedule.
+    </p>
+
+  </details>
+
+  <details>
+
+    <summary>Does my story need to be Christian?</summary>
+
+    <p>
+      Books published under the Mansour Press imprint
+      must align with our Christian mission.
+      This may include imaginative stories that
+      gently communicate biblical values, God's love
+      and the wonder of His creation.
+      Meaningful editorial changes are discussed
+      collaboratively with the author.
+    </p>
+
+  </details>
+
+  <details>
+
+    <summary>What will it cost to illustrate my book?</summary>
+
+    <p>
+      Illustration fees depend on the number of
+      illustrations, artistic medium, complexity
+      and agreed project scope. A personalized
+      proposal is provided before any commitment
+      is made.
+    </p>
+
+  </details>
+
+</section>
+
+<!-- AUTHOR INQUIRY FORM -->
+
+<section class="card cloud mp-section" id="inquire">
+
+  <h2>Tell Us About Your Story</h2>
+
+  <p>
+    Every story begins somewhere.
+    We would love to hear where yours began.
+  </p>
+
+  <p>
+    Whether you are seeking a publisher, an illustrator
+    or guidance along your creative journey, you are
+    welcome to begin a conversation with us.
+  </p>
+
+  <form class="mp-form"
+        action="https://formspree.io/f/xwvgjpwd"
+        method="POST">
+
+    <input type="hidden"
+           name="_subject"
+           value="Mansour Press - New Author Inquiry">
+
+    <input type="hidden"
+           name="source"
+           value="Mansour Press Publishing Page">
+
+    <div class="mp-grid">
+
+      <div>
+        <label for="name">Your Name *</label>
+        <input id="name"
+               name="name"
+               autocomplete="name"
+               required>
+      </div>
+
+      <div>
+        <label for="email">Email Address *</label>
+        <input id="email"
+               name="email"
+               type="email"
+               autocomplete="email"
+               required>
+      </div>
+
+    </div>
+
+    <div class="mp-grid">
+
+      <div>
+        <label for="phone">Phone Number (Optional)</label>
+        <input id="phone"
+               name="phone"
+               type="tel"
+               autocomplete="tel">
+      </div>
+
+      <div>
+        <label for="title">Working Book Title</label>
+        <input id="title" name="book_title">
+      </div>
+
+    </div>
+
+    <div>
+
+      <label for="service">How Can We Help? *</label>
+
+      <select id="service" name="service" required>
+
+        <option value="">Please select</option>
+        <option>Publishing</option>
+        <option>Publishing and Illustration</option>
+        <option>Illustration Only</option>
+        <option>Self-Publishing Assistance</option>
+        <option>I'm Not Sure Yet</option>
+
+      </select>
+
+    </div>
+
+    <div>
+
+      <label for="format">Preferred Book Format</label>
+
+      <select id="format" name="format">
+
+        <option>Not decided yet</option>
+        <option>Paperback</option>
+        <option>Hardcover</option>
+        <option>Paperback and Hardcover</option>
+
+      </select>
+
+    </div>
+
+    <div>
+
+      <label for="message">Tell Us About Your Story *</label>
+
+      <textarea id="message"
+                name="message"
+                placeholder="Share your inspiration, intended readers, manuscript progress and any questions you have."
+                required></textarea>
+
+    </div>
+
+    <p class="mp-note">
+      Please do not submit confidential manuscripts,
+      payment details or sensitive personal information
+      through this initial inquiry form.
+      Submission requests a response from Mansour Press
+      and does not create a publishing agreement
+      or guarantee acceptance.
+    </p>
+
+    <button class="mp-button" type="submit">
+      Begin My Publishing Journey
+    </button>
+
+  </form>
+
+  <hr class="mp-divider">
+
+  <h3>Prefer a Personal Conversation?</h3>
+
+  <p>
+    We welcome calls, texts and emails.
+    We would love to get to know you.
+  </p>
+
+  <p>
+    <strong>Email:</strong>
+    <a href="mailto:mansourpresscompany@gmail.com">
+      mansourpresscompany@gmail.com
+    </a>
+  </p>
+
+  <p>
+    <strong>Call or Text:</strong>
+    <a href="tel:+14078078212">407-807-8212</a>
+  </p>
+
+  <p>
+    Historic Downtown Winter Garden, Florida
+  </p>
+
+</section>
+
+<!-- CLOSING -->
+
+<div class="mp-quote">
+
+  <div class="mp-star" aria-hidden="true">✦</div>
+
+  “Providing for honest things, not only in the sight
+  of the Lord, but also in the sight of men.”
+
+  <cite>2 Corinthians 8:21 · KJV</cite>
+
+  <div style="margin-top:30px;">
+    Your story. Your creative vision.<br>
+    Our commitment to faith and integrity.
+  </div>
+
+</div>
+
+</div>
+
 </main>
 
-<footer class="footer">© 2026 Mansour Press — Made with wonder.</footer>
+<footer class="footer">
+  © 2026 Mansour Press — Made with wonder.
+</footer>
+
 <script src="script.js"></script>
+
 </body>
-</htm
+</html>
+
