@@ -13,223 +13,37 @@
   <link rel="stylesheet" href="style.css">
 
   <style>
-
-    /* AVAILABLE BOOKS SECTION */
-
-    .published-books-section {
-      display: block !important;
-      width: 100%;
-      padding: 32px !important;
-      box-sizing: border-box;
-    }
-
-    .published-books-section > .h2 {
-      display: block;
-      width: 100%;
-      text-align: center;
-      margin: 0 0 16px;
-    }
-
-    .published-books-section > .p {
-      display: block;
-      width: 100%;
-      max-width: 850px;
-      text-align: center;
-      margin: 0 auto 30px;
-    }
-
-    /* TWO BOOK LAYOUT */
-
-    .published-books-grid {
-      display: grid !important;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      align-items: stretch;
-      gap: 28px;
-      width: 100%;
-      max-width: 1000px;
-      margin: 0 auto;
-      box-sizing: border-box;
-    }
-
-    .published-books-grid .book-card {
-      display: grid !important;
-      grid-template-columns: minmax(0, 1fr);
-      grid-template-rows: auto 70px 65px 340px 1fr auto;
-      align-items: center;
-      justify-items: center;
-      width: 100%;
-      max-width: none;
-      min-width: 0;
-      margin: 0;
-      padding: 24px;
-      text-align: center;
-      box-sizing: border-box;
-    }
-
-    .book-number {
-      font-size: 0.8rem;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: #3A7C92;
-      margin: 0 0 12px;
-    }
-
-    .published-books-grid .book-title {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      width: 100%;
-      margin: 0;
-      text-align: center;
-      line-height: 1.2;
-    }
-
-    .published-books-grid .availability-label {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      width: 100%;
-      color: #3A7C92;
-      font-weight: 600;
-      text-align: center;
-      line-height: 1.3;
-      margin: 0;
-    }
-
-    /* BOOK IMAGES */
-
-    .published-books-grid .published-book-cover {
-      display: block;
-      width: 100%;
-      height: 100%;
-      max-width: 340px;
-      max-height: 320px;
-      object-fit: contain;
-      object-position: center;
-      border-radius: 12px;
-      margin: 0 auto;
-      box-sizing: border-box;
-    }
-
-    .published-books-grid .book-description {
-      width: 100%;
-      align-self: start;
-      text-align: center;
-      line-height: 1.6;
-      padding: 18px 0;
-      margin: 0;
-      box-sizing: border-box;
-    }
-
-    /* PURCHASE BUTTONS */
-
-    .published-books-grid .purchase-buttons {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr);
-      grid-template-rows: minmax(52px, auto) minmax(52px, auto);
-      align-items: center;
-      justify-items: center;
-      gap: 12px;
-      width: 100%;
-      margin: 0;
-      padding-top: 12px;
-      box-sizing: border-box;
-    }
-
-    .amazon-buy-button,
-    .barnes-buy-button {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      width: 100%;
-      max-width: 300px;
-      min-height: 48px;
-      padding: 12px 18px;
-      border-radius: 999px;
-      font-size: 0.95rem;
-      font-weight: 600;
-      line-height: 1.3;
-      text-align: center;
-      text-decoration: none;
-      box-sizing: border-box;
-      transition: transform 0.15s ease;
-    }
-
-    .amazon-buy-button {
-      background: rgba(255, 255, 255, 0.92);
-      color: #1f3557;
-      border: 1px solid rgba(31, 53, 87, 0.2);
-    }
-
-    .barnes-buy-button {
-      background: #3A7C92;
-      color: #ffffff;
-      border: 1px solid #3A7C92;
-    }
-
-    .amazon-buy-button:hover,
-    .amazon-buy-button:focus,
-    .barnes-buy-button:hover,
-    .barnes-buy-button:focus {
-      transform: translateY(-2px);
-      text-decoration: none;
-    }
-
-    .hardcover-note {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 48px;
-      font-size: 0.95rem;
-      font-style: italic;
-      color: #3A7C92;
-      text-align: center;
-      margin: 0;
-    }
-
-    /* MOBILE LAYOUT */
-
-    @media (max-width: 700px) {
-
-      .published-books-section {
-        padding: 18px !important;
-      }
-
-      .published-books-grid {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 24px;
-      }
-
-      .published-books-grid .book-card {
-        grid-template-rows: auto auto auto 300px auto auto;
-        padding: 20px 16px;
-      }
-
-      .published-books-grid .book-title {
-        margin-bottom: 12px;
-      }
-
-      .published-books-grid .availability-label {
-        margin-bottom: 12px;
-      }
-
-      .published-books-grid .published-book-cover {
-        max-height: 280px;
-        max-width: 300px;
-      }
-
-      .published-books-grid .book-description {
-        padding: 16px 0;
-      }
-
-      .amazon-buy-button,
-      .barnes-buy-button {
-        max-width: 300px;
-      }
-
-    }
-
-  </style>
+.books-page{gap:24px}
+.books-page .page-title{text-align:center;color:#f2d69a;font-weight:500;margin:12px 0 0}
+.books-hero{text-align:center;background:linear-gradient(145deg,#1b2c4a,#101a32);color:#f0f2f8;border:1px solid #d9bd807d;border-radius:32px;padding:clamp(28px,5vw,48px);box-shadow:0 20px 50px #0004}
+.books-kicker{font-size:12px;letter-spacing:1.8px;text-transform:uppercase;color:#e8c98e;margin:0 0 12px}
+.books-hero h2{font-size:clamp(30px,5vw,48px);color:#f1d69c;line-height:1.16;font-weight:500;margin:0 0 18px}
+.books-hero p:last-child{font-size:18px;line-height:1.75;max-width:66ch;margin:0 auto}
+.books-section{padding:clamp(20px,4vw,36px);background:#faf8f3;border:1px solid #d9bd805e;border-radius:30px}
+.books-section>h2{font-size:clamp(26px,4vw,36px);font-weight:500;color:#795820;text-align:center;margin:0 0 12px}
+.books-section>p{font-size:17px;color:#35465d;line-height:1.65;text-align:center;margin:0 auto 24px;max-width:68ch}
+.published-books-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch}
+.books-page .book-card{display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0;padding:clamp(16px,3vw,26px);border:1px solid #ded0b1;border-radius:24px;box-shadow:none;background:#fffdfa}
+.books-page .book-number{font-size:12px;letter-spacing:1.7px;text-transform:uppercase;color:#795820;margin:0 0 10px}
+.books-page .book-title{display:block;color:#1d314f;font-weight:600;font-size:clamp(21px,3vw,28px);line-height:1.25;margin:0 0 10px}
+.books-page .availability-label{font-size:14px;color:#795820;margin:0 0 18px;min-height:2.6em}
+.books-cover-frame{width:100%;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;margin:0 auto 18px;background:#edf0f7;border-radius:15px;overflow:hidden}
+.books-cover-frame img{width:100%;height:100%;object-fit:contain;display:block}
+.books-page .book-description{font-size:17px;color:#34465c;line-height:1.65;margin:0 0 18px}
+.books-page .purchase-buttons{width:100%;margin-top:auto;display:grid;gap:10px;justify-items:center}
+.books-page .purchase-buttons a{display:flex;align-items:center;justify-content:center;max-width:100%;width:100%;text-decoration:none;box-sizing:border-box}
+.books-page .hardcover-note{font-size:15px;color:#795820;font-style:italic;margin:12px 0;min-height:40px}
+.books-upcoming{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.books-upcoming .book-card{align-items:flex-start;text-align:left}
+.books-upcoming .book-title{font-size:23px}
+.books-upcoming .book-description{margin-bottom:0}
+.books-page .book-sub{font-size:13px;color:#795820;letter-spacing:1px;text-transform:uppercase;margin:0 0 13px}
+.books-quote{text-align:center;color:#efd39a;max-width:740px;font-size:clamp(21px,3vw,27px);font-style:italic;line-height:1.6;margin:8px auto;padding:12px}
+.books-page .books-launch{text-align:center}
+.books-page .books-launch .cloud-link{display:inline-flex;font-weight:600}
+.books-page a:focus-visible{outline:3px solid #a47d34;outline-offset:3px}
+@media(max-width:700px){.published-books-grid,.books-upcoming{grid-template-columns:1fr}.books-page .availability-label{min-height:0}.books-cover-frame{max-width:360px}.books-section{border-radius:22px}}
+</style>
 
 </head>
 
@@ -246,7 +60,7 @@
     </a>
 
     <nav class="nav" aria-label="Primary">
-      <a class="cloud-link" href="books.html">Books</a>
+      <a class="cloud-link" href="books.html" aria-current="page">Books</a>
       <a class="cloud-link" href="discover.html">Ministry</a>
       <a class="cloud-link" href="author.html">Author</a>
       <a class="cloud-link" href="contact.html">Contact</a>
@@ -256,299 +70,37 @@
 
   </header>
 
-  <main class="page">
-
-    <div class="page-inner">
-
-      <h1 class="page-title">Books</h1>
-
-      <!-- SERIES INTRO -->
-
-      <section class="card cloud">
-
-        <h2 class="h2">
-          The Little Light, Little Lamb Collection
-        </h2>
-
-        <p class="p">
-          A six-book Christian children's series created to disciple little
-          hearts through everyday moments with Jesus. Each story gently helps
-          children grow in peace, prayer, gratitude, joy, love, and trust in
-          the Good Shepherd.
-        </p>
-
-      </section>
-
-      <!-- AVAILABLE BOOKS -->
-
-      <section class="card cloud published-books-section">
-
-        <h2 class="h2">
-          Stories for Little Hearts
-        </h2>
-
-        <p class="p">
-          From the first light of morning to the quiet moments before sleep,
-          help your little ones discover God's love in every part of their day.
-        </p>
-
-        <div class="published-books-grid">
-
-          <!-- BOOK ONE -->
-
-          <div class="book-card">
-
-            <div class="book-number">
-              Book One
-            </div>
-
-            <div class="book-title">
-              Good Night, Little Lamb
-            </div>
-
-            <p class="availability-label">
-              Available in Hardcover &amp; Paperback
-            </p>
-
-            <img
-              class="published-book-cover"
-              src="good-night-little-lamb-available-hardcover-paperback.png.PNG"
-              alt="Good Night, Little Lamb available in hardcover and paperback"
-            >
-
-            <p class="book-description">
-              Ending each day with peace, prayer, and the comfort
-              of God's loving care.
-            </p>
-
-            <div class="purchase-buttons">
-
-              <a
-                class="amazon-buy-button"
-                href="https://a.co/d/08yD9VXP"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Buy Paperback on Amazon
-              </a>
-
-              <a
-                class="barnes-buy-button"
-                href="https://www.barnesandnoble.com/w/good-night-little-lamb-sabrina-c-mansour/1151125403?ean=9798234110640"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Buy Hardcover on Barnes &amp; Noble
-              </a>
-
-            </div>
-
-          </div>
-
-          <!-- BOOK TWO -->
-
-          <div class="book-card">
-
-            <div class="book-number">
-              Book Two
-            </div>
-
-            <div class="book-title">
-              Good Morning, Little Lamb
-            </div>
-
-            <p class="availability-label">
-              Available Now in Paperback
-            </p>
-
-            <img
-              class="published-book-cover"
-              src="Good Morning.png"
-              alt="Good Morning, Little Lamb book cover"
-            >
-
-            <p class="book-description">
-              Welcoming each new day with joy, gratitude, and praise
-              to the One who made it.
-            </p>
-
-            <div class="purchase-buttons">
-
-              <a
-                class="amazon-buy-button"
-                href="https://a.co/d/05jht1sz"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Buy Paperback on Amazon
-              </a>
-
-              <p class="hardcover-note">
-                Hardcover coming soon!
-              </p>
-
-              <!-- Add hardcover purchase link here when available. -->
-
-            </div>
-
-          </div>
-
-        </div>
-
-      </section>
-
-      <!-- THE JOURNEY AHEAD -->
-
-      <section class="card cloud">
-
-        <h2 class="h2">
-          The Journey Ahead
-        </h2>
-
-        <p class="p journey-intro">
-          More Little Lamb stories are being prayerfully created.
-        </p>
-
-        <div class="grid journey-grid">
-
-          <!-- BOOK THREE -->
-
-          <div class="book-card">
-
-            <div class="book-title">
-              Little Lamb Talks with God
-            </div>
-
-            <p class="book-sub">
-              Coming Soon
-            </p>
-
-            <p class="book-description">
-              Learning that prayer is simply talking with God
-              throughout every moment of the day.
-            </p>
-
-            <p class="story-prayer">
-              Praying Over This Story
-            </p>
-
-          </div>
-
-          <!-- BOOK FOUR -->
-
-          <div class="book-card">
-
-            <div class="book-title">
-              Little Lamb Finds Joy
-            </div>
-
-            <p class="book-sub">
-              Coming Soon
-            </p>
-
-            <p class="book-description">
-              Discovering God's goodness in creation, family,
-              friendships, and everyday blessings.
-            </p>
-
-            <p class="story-prayer">
-              Praying Over This Story
-            </p>
-
-          </div>
-
-          <!-- BOOK FIVE -->
-
-          <div class="book-card">
-
-            <div class="book-title">
-              Little Lamb Loves Like Jesus
-            </div>
-
-            <p class="book-sub">
-              Coming Soon
-            </p>
-
-            <p class="book-description">
-              Learning kindness, forgiveness, patience, compassion,
-              and the joy of serving others.
-            </p>
-
-            <p class="story-prayer">
-              Praying Over This Story
-            </p>
-
-          </div>
-
-          <!-- BOOK SIX -->
-
-          <div class="book-card">
-
-            <div class="book-title">
-              Little Lamb Walks with the Good Shepherd
-            </div>
-
-            <p class="book-sub">
-              Coming Soon
-            </p>
-
-            <p class="book-description">
-              Inspired by Psalm 23, this gentle story teaches children
-              to trust Jesus wherever life leads, knowing the Good
-              Shepherd is always with them.
-            </p>
-
-            <p class="story-prayer">
-              Praying Over This Story
-            </p>
-
-          </div>
-
-        </div>
-
-      </section>
-
-      <!-- CLOSING NOTE -->
-
-      <section class="card cloud">
-
-        <p class="collection-closing">
-          Every story begins in prayer before it begins on paper.
-          Thank you for joining us as God writes this journey
-          one page at a time.
-        </p>
-
-      </section>
-
-      <!-- LAUNCH UPDATES -->
-
-      <section class="card cloud">
-
-        <h2 class="h2">
-          Launch Updates
-        </h2>
-
-        <p class="p">
-          Join the Mansour Press launch list for release announcements,
-          cover reveals, and behind-the-scenes updates.
-        </p>
-
-        <p class="p launch-link">
-
-          <a
-            class="cloud-link"
-            href="mailto:mansourpresscompany@gmail.com"
-          >
-            Join the List
-          </a>
-
-        </p>
-
-      </section>
-
-    </div>
-
-  </main>
+  <main class="page"><div class="page-inner books-page">
+<h1 class="page-title">Our Books</h1>
+<section class="books-hero">
+<p class="books-kicker">✦ Little Light, Little Lamb ✦</p>
+<h2>Stories to nurture little hearts.</h2>
+<p>A six-book Christian children's series created to disciple little hearts through everyday moments with Jesus. Each story gently helps children grow in peace, prayer, gratitude, joy, love and trust in the Good Shepherd.</p>
+</section>
+<section class="books-section">
+<h2>Discover the Collection</h2>
+<p>From the first light of morning to the quiet moments before sleep, help your little ones discover God's love in every part of their day.</p>
+<div class="published-books-grid">
+<article class="book-card"><p class="book-number">Book One · Peace &amp; trust</p><h3 class="book-title">Good Night, Little Lamb</h3><p class="availability-label">Available in hardcover &amp; paperback</p>
+<figure class="books-cover-frame"><img src="good-night-little-lamb-available-hardcover-paperback.png.PNG" alt="Good Night, Little Lamb available in hardcover and paperback"></figure>
+<p class="book-description">Ending each day with peace, prayer and the comfort of God's loving care.</p>
+<div class="purchase-buttons"><a class="amazon-buy-button" href="https://a.co/d/08yD9VXP" target="_blank" rel="noopener noreferrer">Paperback · Amazon</a><a class="barnes-buy-button" href="https://www.barnesandnoble.com/w/good-night-little-lamb-sabrina-c-mansour/1151125403?ean=9798234110640" target="_blank" rel="noopener noreferrer">Hardcover · Barnes &amp; Noble</a></div>
+</article>
+<article class="book-card"><p class="book-number">Book Two · Gratitude &amp; praise</p><h3 class="book-title">Good Morning, Little Lamb</h3><p class="availability-label">Available now in paperback</p>
+<figure class="books-cover-frame"><img src="Good Morning.png" alt="Good Morning, Little Lamb book cover"></figure>
+<p class="book-description">Welcoming each new day with joy, gratitude and praise to the One who made it.</p>
+<div class="purchase-buttons"><a class="amazon-buy-button" href="https://a.co/d/05jht1sz" target="_blank" rel="noopener noreferrer">Paperback · Amazon</a><p class="hardcover-note">Hardcover coming soon</p></div>
+</article>
+</div></section>
+<section class="books-section"><h2>The Journey Ahead</h2><p>Four more Little Lamb stories are being prayerfully created.</p><div class="books-upcoming">
+<article class="book-card"><p class="book-number">Book Three · Prayer</p><h3 class="book-title">Little Lamb Talks with God</h3><p class="book-sub">Coming soon</p><p class="book-description">Learning that prayer is simply talking with God throughout every moment of the day.</p></article>
+<article class="book-card"><p class="book-number">Book Four · Joy</p><h3 class="book-title">Little Lamb Finds Joy</h3><p class="book-sub">Coming soon</p><p class="book-description">Discovering God's goodness in creation, family, friendships and everyday blessings.</p></article>
+<article class="book-card"><p class="book-number">Book Five · Love</p><h3 class="book-title">Little Lamb Loves Like Jesus</h3><p class="book-sub">Coming soon</p><p class="book-description">Learning kindness, forgiveness, patience, compassion and the joy of serving others.</p></article>
+<article class="book-card"><p class="book-number">Book Six · Trust</p><h3 class="book-title">Little Lamb Walks with the Good Shepherd</h3><p class="book-sub">Coming soon</p><p class="book-description">Inspired by Psalm 23, this gentle story teaches children to trust Jesus wherever life leads, knowing the Good Shepherd is always with them.</p></article>
+</div></section>
+<blockquote class="books-quote">Every story begins in prayer before it begins on paper. Thank you for joining us as God writes this journey one page at a time.</blockquote>
+<section class="books-section books-launch"><h2>Stay Part of the Story</h2><p>Join the Mansour Press launch list for release announcements, cover reveals and behind-the-scenes updates.</p><a class="cloud-link" href="mailto:mansourpresscompany@gmail.com?subject=Join%20the%20Mansour%20Press%20Launch%20List">Join the List</a></section>
+</div></main>
 
   <footer class="footer">
     © 2026 Mansour Press — Made with wonder.
