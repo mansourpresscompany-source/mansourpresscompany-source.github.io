@@ -6,6 +6,26 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Contact • Mansour Press</title>
 <link rel="stylesheet" href="style.css" />
+<meta name="description" content="Connect with Mansour Press for author visits, Christian publishing, books and ministry inquiries.">
+<style>
+.contact-page {gap:22px}
+.contact-page .page-title {text-align:center}
+.contact-intro {text-align:center;max-width:660px;margin:0 auto;color:#f1e8d4;font-size:19px;line-height:1.65}
+.contact-grid {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:20px;align-items:start}
+.contact-grid .card {padding:clamp(22px,4vw,34px)}
+.contact-details {display:grid;gap:18px;margin-top:24px}
+.contact-details p {margin:0;line-height:1.6;overflow-wrap:anywhere}
+.contact-details strong,.contact-page label {display:block;color:#76551f;font-weight:600;margin-bottom:5px}
+.contact-details a {color:#253a59}
+.contact-page .form {gap:16px}
+.contact-page input,.contact-page select,.contact-page textarea {width:100%;font:16px system-ui,sans-serif;padding:13px 14px;background:#fff;border:1px solid #aab6c7;border-radius:13px;color:#182b49}
+.contact-page textarea {min-height:145px}
+.contact-page input:focus-visible,.contact-page select:focus-visible,.contact-page textarea:focus-visible {outline:2px solid #9e7532;outline-offset:2px}
+.contact-page .btn {justify-self:center;min-width:190px}
+.contact-page .contact-note {font-size:14px;line-height:1.6;color:#46546a}
+.contact-verse {text-align:center;font-style:italic;color:#f1d18d;font-size:19px;line-height:1.6;margin:6px auto 24px;max-width:650px}
+@media(max-width:760px){.contact-grid{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <canvas id="sky" aria-hidden="true"></canvas>
@@ -15,7 +35,7 @@
 <a class="brand" href="index.html"><span class="sparkle">✦</span><span class="title">Mansour Press</span></a>
 <nav class="nav" aria-label="Primary">
 <a class="cloud-link" href="books.html">Books</a>
-<a class="cloud-link" href="discover.html">Discover</a>
+<a class="cloud-link" href="discover.html">Ministry</a>
 <a class="cloud-link" href="author.html">Author</a>
 <a class="cloud-link" href="contact.html">Contact</a>
 <a class="cloud-link" href="mansour-press.html">Mansour Press</a>
@@ -24,35 +44,34 @@
 </header>
 
 <main class="page">
-<div class="page-inner">
-<h1 class="page-title">Contact</h1>
-
-<section class="card cloud">
-<h2 class="h2">Reach out</h2>
-<p class="p">Questions, collaborations, bookstores, or events—reach out here.</p>
-
-<div style="margin-top:14px; display:grid; gap:8px;">
-<p class="p"><strong>Location:</strong> Winter Garden, FL, USA</p>
-<p class="p"><strong>Phone:</strong> <a href="tel:+14078078212">+1 (407) 807-8212</a></p>
-<p class="p"><strong>Hours:</strong> Mon–Thu 9:00am–5:00pm • Fri–Sun Closed</p>
+<div class="page-inner contact-page">
+<h1 class="page-title">Let’s Connect</h1>
+<p class="contact-intro">Every meaningful connection begins somewhere. Whether you are a reader, educator, bookseller or an author with a story on your heart, we would love to hear from you.</p>
+<div class="contact-grid">
+<section class="card" aria-labelledby="contact-hello">
+<h2 class="h2" id="contact-hello">A warm welcome</h2>
+<p class="p">Thank you for being part of the growing story of Mansour Press.</p>
+<div class="contact-details">
+<p class="p"><strong>Email</strong><a href="mailto:mansourpresscompany@gmail.com">mansourpresscompany@gmail.com</a></p>
+<p class="p"><strong>Phone</strong><a href="tel:+14078078212">+1 (407) 807-8212</a></p>
+<p class="p"><strong>Rooted in</strong>Winter Garden, Florida, USA</p>
+<p class="p"><strong>Office hours</strong>Monday–Thursday, 9 a.m.–5 p.m.<br>Friday–Sunday, closed</p>
 </div>
 </section>
-
-<section class="card cloud">
-<h2 class="h2">Send a message</h2>
-
-<form
-    class="form"
-    action="https://formspree.io/f/xwvgjpwd"
-    method="POST">
-<input type="text" name="name" placeholder="Your name" required />
-<input type="email" name="email" placeholder="Your email" required />
-<textarea name="message" placeholder="Write your message…" required></textarea>
-<button class="btn" type="submit">Send</button>
+<section class="card" aria-labelledby="contact-message">
+<h2 class="h2" id="contact-message">Send us a message</h2>
+<form class="form" action="https://formspree.io/f/xwvgjpwd" method="POST">
+<input type="hidden" name="_subject" value="Mansour Press – Website Inquiry">
+<div><label for="contact-name">Your name</label><input id="contact-name" name="name" autocomplete="name" required></div>
+<div><label for="contact-email">Your email</label><input id="contact-email" type="email" name="email" autocomplete="email" required></div>
+<div><label for="contact-topic">How can we help?</label><select id="contact-topic" name="topic" required><option value="">Choose a topic</option><option>Books and orders</option><option>School, church or library visit</option><option>Publishing and illustration</option><option>Bookstore and wholesale inquiries</option><option>Ministry and collaboration</option><option>Other</option></select></div>
+<div><label for="contact-message-text">Your message</label><textarea id="contact-message-text" name="message" required></textarea></div>
+<button class="btn" type="submit">Send Message</button>
+<p class="contact-note">For author submissions, you can also visit our <a href="mansour-press.html#publish-with-us">Publish With Us</a> section.</p>
 </form>
-
-
 </section>
+</div>
+<blockquote class="contact-verse">“Let all that you do be done in love.”<br><span style="font-size:15px">1 Corinthians 16:14 (ESV)</span></blockquote>
 </div>
 </main>
 
