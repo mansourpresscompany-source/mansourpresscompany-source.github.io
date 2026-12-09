@@ -3,8 +3,34 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Discover • Mansour Press</title>
+<title>Ministry • Mansour Press</title>
 <link rel="stylesheet" href="style.css" />
+<meta name="description" content="Explore the ministry of Mansour Press: Christian storytimes, school visits, community outreach and faith-filled resources for little hearts.">
+<style>
+.ministry {gap:24px}
+.ministry .page-title {text-align:center;color:#f2d28c;margin:18px 0 0}
+.ministry-hero {text-align:center;padding:clamp(28px,5vw,52px);background:linear-gradient(145deg,#182944,#101a32);border:1px solid rgba(242,210,140,.45);color:#f5f4ef;box-shadow:0 22px 60px #0005}
+.ministry-kicker {font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#e8c984;margin:0 0 14px}
+.ministry-hero h2 {color:#f2d28c;font-size:clamp(32px,5vw,48px);font-weight:500;line-height:1.15;margin:0 0 18px}
+.ministry-hero p:not(.ministry-kicker) {font-size:18px;line-height:1.75;max-width:65ch;margin:0 auto;color:#f1f3fa}
+.ministry-section {padding:clamp(22px,4vw,36px)}
+.ministry-section h2 {font-size:clamp(25px,4vw,34px);font-weight:500;color:#805d25;margin:0 0 14px}
+.ministry-section p {color:#24364e;font-size:17px;line-height:1.75;margin:0 0 12px}
+.ministry-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px}
+.ministry-visit {background:#fffdf9;border:1px solid #dac9a6;border-radius:22px;padding:24px;min-width:0}
+.ministry-visit h3 {color:#253750;font-size:23px;margin:9px 0 10px}
+.ministry-visit .ministry-kicker {color:#805d25;font-size:11px;line-height:1.5;margin:0}
+.ministry-visit p:last-child,.ministry-section p:last-child {margin-bottom:0}
+.ministry-action {display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#fffdf5,#f3e6c7);border:1px solid #c6a66d;border-radius:999px;padding:13px 24px;min-height:48px;color:#644819;font-weight:600;text-decoration:none;text-align:center;box-shadow:0 6px 16px #0002}
+.ministry-action:hover {background:#fff5d8;transform:translateY(-2px)}
+.ministry-action:focus-visible {outline:3px solid #9e7532;outline-offset:4px}
+.ministry-actions {display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:22px}
+.ministry-invite {text-align:center}
+.ministry-scripture {text-align:center;color:#f0d69c;font-style:italic;font-size:clamp(18px,3vw,24px);line-height:1.65;margin:12px auto 24px;max-width:660px;padding:12px}
+.ministry-scripture cite {display:block;font-size:15px;font-style:normal;color:#f4e7cb;margin-top:10px}
+@media(max-width:650px){.ministry-grid{grid-template-columns:1fr}.ministry-visit{padding:20px}.ministry-actions{flex-direction:column;align-items:stretch}}
+@media(prefers-reduced-motion:reduce){.ministry-action:hover{transform:none}}
+</style>
 </head>
 <body>
 <canvas id="sky" aria-hidden="true"></canvas>
@@ -14,7 +40,7 @@
 <a class="brand" href="index.html"><span class="sparkle">✦</span><span class="title">Mansour Press</span></a>
 <nav class="nav" aria-label="Primary">
 <a class="cloud-link" href="books.html">Books</a>
-<a class="cloud-link" href="discover.html">Discover</a>
+<a class="cloud-link" href="discover.html" aria-current="page">Ministry</a>
 <a class="cloud-link" href="author.html">Author</a>
 <a class="cloud-link" href="contact.html">Contact</a>
 <a class="cloud-link" href="mansour-press.html">Mansour Press</a>
@@ -23,25 +49,63 @@
 </header>
 
 <main class="page">
-<div class="page-inner">
-<h1 class="page-title">Discover the Story</h1>
-
-<section class="card cloud">
-<p class="p">
-Mansour Press is built on love for the Word and love for writing—stories tender enough for bedtime, and strong enough to plant truth in a child’s heart.
-</p>
-
-<ul class="list">
-<li>Gentle Christian themes (warm, not heavy)</li>
-<li>Majestic creation wonder (heavenly, astral feel)</li>
-<li>The Little Lamb as a comforting guide</li>
-</ul>
-
-<p class="p" style="margin-top:14px; font-style: italic;">
-“Light, love, and truth—woven into stories children want to hear again.”
-</p>
-<p class="p" style="margin-top:6px; color: rgba(20,35,60,0.65);">— Mansour Press</p>
+<div class="page-inner ministry">
+<h1 class="page-title">Ministry</h1>
+<section class="card ministry-hero" aria-labelledby="ministry-heart">
+<p class="ministry-kicker">✦ Beyond the pages · Into little hearts ✦</p>
+<h2 id="ministry-heart">Planting Seeds of Faith</h2>
+<p>Mansour Press began with a love for God’s Word and a desire to share His truth through stories. Beyond the pages of our books, we seek to serve children, families and communities, planting seeds of faith and trusting God to give the growth.</p>
 </section>
+<section class="card ministry-section" aria-labelledby="ministry-visits">
+<h2 id="ministry-visits">Where Seeds Have Been Planted</h2>
+<p>We are grateful for the doors God has opened to share stories, encourage young readers and celebrate His love together.</p>
+<div class="ministry-grid">
+<article class="ministry-visit">
+<p class="ministry-kicker">Library storytime</p>
+<h3>Foundation Academy</h3>
+<p>Sharing <em>Good Night, Little Lamb</em> with young readers in a welcoming school library, encouraging a love for reading and the wonder of God’s creation.</p>
+</article>
+<article class="ministry-visit">
+<p class="ministry-kicker">Chapel storytime</p>
+<h3>Little Hands Learning Academy</h3>
+<p>A special opportunity to share the Little Light, Little Lamb series during chapel, bringing storytelling and faith together in a joyful time with little hearts.</p>
+</article>
+<article class="ministry-visit">
+<p class="ministry-kicker">Our church family</p>
+<h3>Garden City Church</h3>
+<p>Our home church, where we worship, grow in faith and are encouraged to use the gifts God has entrusted to us. We are thankful for the support of our church family as this ministry grows.</p>
+</article>
+<article class="ministry-visit">
+<p class="ministry-kicker">Looking ahead</p>
+<h3>More Seeds to Plant</h3>
+<p>We welcome opportunities to visit schools, churches, libraries and early learning communities, sharing stories that point little hearts toward God.</p>
+</article>
+</div>
+</section>
+<section class="card ministry-section">
+<h2>Growing Together</h2>
+<p>We believe that the gifts God gives us are meant to be shared. Our hope is to connect Christian authors, educators, churches and families who feel called to nurture faith in children through literature. Together, we can encourage one another and plant seeds far beyond what we could do alone.</p>
+<a class="ministry-action" href="mansour-press.html#publish-with-us">Connect with Mansour Press</a>
+</section>
+<section class="card ministry-section">
+<h2>Resources for Little Hearts</h2>
+<p>Faith-filled moments can begin anywhere: at bedtime, in the classroom or around the family table. Here are two simple ways to continue the conversation after a story.</p>
+<div class="ministry-grid">
+<article class="ministry-visit"><h3>A Little Gratitude Activity</h3><p>Invite a child to draw three things God has made that they are thankful for. Talk about each picture and thank God together.</p></article>
+<article class="ministry-visit"><h3>A Little Prayer</h3><p>Dear God, thank You for making me and loving me. Help me see Your goodness in the world around me and share Your love with others. Amen.</p></article>
+</div>
+<p style="margin-top:18px">We look forward to sharing more printable activities and storytime resources as our ministry grows.</p>
+</section>
+<section class="card ministry-section ministry-invite">
+<p class="ministry-kicker" style="color:#805d25">Let’s plant seeds together</p>
+<h2>Invite Us to Your School or Church</h2>
+<p>Would you like to welcome an author for a storytime, chapel visit or community reading? We would love to hear about your school, church, library or ministry and explore how we might serve together.</p>
+<div class="ministry-actions">
+<a class="ministry-action" href="mailto:mansourpresscompany@gmail.com?subject=Author%20Visit%20Inquiry">Request an Author Visit</a>
+<a class="ministry-action" href="books.html">Explore Our Books</a>
+</div>
+</section>
+<blockquote class="ministry-scripture">“I planted the seed, Apollos watered it, but God has been making it grow.”<cite>1 Corinthians 3:6 (NIV)</cite></blockquote>
 </div>
 </main>
 
