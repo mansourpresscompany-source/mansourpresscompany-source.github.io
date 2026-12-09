@@ -1,3 +1,29 @@
+
+/* MANSOUR PRESS — shared animated header */
+(() => {
+  function installBrand() {
+    const brand = document.querySelector(".topbar .brand");
+    if (!brand || brand.classList.contains("brand-logo")) return;
+    brand.classList.add("brand-logo");
+    brand.setAttribute("aria-label", "Mansour Press Home");
+    brand.innerHTML = '<picture><source media="(prefers-reduced-motion: reduce)" srcset="mansour-logo-original-star.png"><img src="mansour-logo-original-animated.png" alt="Mansour Press — gold calligraphy with fountain pen and star" width="840" height="440" fetchpriority="high"></picture>';
+    const style = document.createElement("style");
+    style.textContent = `
+      .brand.brand-logo { display:flex; justify-content:center; align-items:center; width:min(540px, 92vw); margin:0 auto; padding:0; text-decoration:none; background:transparent; }
+      .brand-logo picture { display:block; width:100%; }
+      .brand-logo img { display:block; width:100%; height:auto; object-fit:contain; background:transparent; border:none; box-shadow:none; }
+      .topbar { padding-top:0; gap:14px; }
+      @media (max-width:700px) {
+        .brand.brand-logo { width:min(390px, 94vw); }
+        .topbar { padding-top:0; gap:10px; }
+      }
+    `;
+    document.head.appendChild(style);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", installBrand, {once:true});
+  else installBrand();
+})();
+
 /* Mansour Press — animated sky
 - Nebula haze (visible)
 - Slowly drifting stars + twinkle
