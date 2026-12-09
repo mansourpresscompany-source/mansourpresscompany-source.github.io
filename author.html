@@ -6,6 +6,33 @@
 <title>Sabrina C. Mansour | Author, Illustrator & Founder</title>
 <meta name="description" content="Meet Sabrina C. Mansour, author, illustrator, and founder of Mansour Press—a Christian publishing house dedicated to creating beautifully crafted books that inspire wonder, strengthen faith, and point readers toward the truth of God's Word." />
 <link rel="stylesheet" href="style.css" />
+<style>
+.author-page {gap:24px}
+.author-page .page-title {text-align:center;color:#f0d39a;font-weight:500;margin:18px 0 0}
+.author-intro {display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center;gap:clamp(24px,5vw,52px);padding:clamp(22px,4vw,46px);background:linear-gradient(145deg,#1b2d4c,#101a32);border:1px solid #d8bd785e;color:#f9f5eb}
+.author-portrait {margin:0;min-width:0;text-align:center}
+.author-portrait img {display:block;width:100%;max-width:320px;height:auto;margin:0 auto;border-radius:48% 48% 18px 18px;border:3px solid #d9bd82;box-shadow:0 15px 38px #0005}
+.author-portrait figcaption {color:#e7c98d;font-size:14px;font-style:italic;line-height:1.5;margin-top:12px}
+.author-eyebrow {font-size:12px;letter-spacing:1.9px;line-height:1.6;text-transform:uppercase;color:#e9cb91;margin:0 0 12px}
+.author-intro h2 {color:#f3d69b;font-weight:500;font-size:clamp(32px,5vw,54px);line-height:1.1;margin:0 0 12px}
+.author-role {font-size:16px;line-height:1.5;color:#ead4aa;margin:0 0 20px}
+.author-intro .author-lead {font-size:clamp(19px,2.3vw,24px);font-style:italic;line-height:1.45;margin:0 0 14px;color:#fff8e9}
+.author-intro .author-text {color:#f0f3fa;font-size:18px;line-height:1.75;margin:0}
+.author-section {padding:clamp(24px,4vw,38px);background:rgba(250,251,255,.96);border:1px solid #d8bd7859}
+.author-section h2 {color:#795820;font-size:clamp(26px,4vw,35px);font-weight:500;margin:0 0 16px;line-height:1.2}
+.author-section p {font-size:18px;line-height:1.75;color:#24364e;margin:0 0 15px}
+.author-section p:last-child {margin-bottom:0}
+.author-columns {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.author-columns .author-section {height:100%}
+.author-section .author-kicker {font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:#795820;margin:0 0 12px}
+.author-reflection {text-align:center;max-width:760px;margin:4px auto;padding:16px 24px;color:#f2d9a5}
+.author-reflection blockquote {font-size:clamp(22px,3.5vw,30px);line-height:1.55;font-style:italic;margin:0 0 18px}
+.author-reflection p {color:#f5ebd5;font-size:18px;margin:0}
+.author-connect {text-align:center}
+.author-links {display:flex;flex-wrap:wrap;justify-content:center;gap:20px;margin:26px 0 6px}
+.author-links .cloud-link {font-size:16px;min-height:48px;font-weight:600;text-align:center}
+@media(max-width:700px){.author-intro,.author-columns{grid-template-columns:1fr}.author-intro{text-align:center}.author-portrait img{max-width:235px}.author-links{gap:18px}.author-section p,.author-intro .author-text{font-size:17px}}
+</style>
 </head>
 
 <body>
@@ -23,7 +50,7 @@
 <nav class="nav" aria-label="Primary">
 <a class="cloud-link" href="books.html">Books</a>
 <a class="cloud-link" href="discover.html">Ministry</a>
-<a class="cloud-link" href="author.html">Author</a>
+<a class="cloud-link" href="author.html" aria-current="page">Author</a>
 <a class="cloud-link" href="contact.html">Contact</a>
 <a class="cloud-link" href="mansour-press.html">Mansour Press</a>
 <a class="cloud-link" href="wonderfully-made.html">Wonderfully Made</a>
@@ -32,64 +59,65 @@
 </header>
 
 <main class="page">
+<div class="page-inner author-page">
+<h1 class="page-title">Meet the Author</h1>
 
-<div class="page-inner">
-
-<h1 class="page-title">About the Author</h1>
-
-<section class="card cloud">
-
-<div class="author-wrap">
-
-<img
-class="author-photo"
-src="author.jpg"
-alt="Sabrina C. Mansour, author, illustrator, and founder of Mansour Press" />
-
+<section class="card author-intro" aria-labelledby="author-name">
+<figure class="author-portrait">
+<img src="author.jpg" alt="Portrait of Sabrina C. Mansour, founder of Mansour Press">
+<figcaption>Christian author. Planting seeds.</figcaption>
+</figure>
 <div>
-
-<h2 class="h2">Sabrina C. Mansour</h2>
-
-<p class="p">
-<strong>Author • Illustrator • Founder of Mansour Press</strong>
-</p>
-
-<p class="p" style="margin-top:12px;">
-I never set out simply to write books.
-</p>
-
-<p class="p" style="margin-top:12px;">
-I believe God uses stories to shape hearts, awaken wonder, and remind us of His truth. Whether through a gentle bedtime story, a work of discipleship, or a book exploring the beauty of His creation, my prayer is always the same—that every page points beyond itself and toward the One who wrote the greatest story of all.
-</p>
-
-<p class="p" style="margin-top:12px;">
-Mansour Press was founded from a desire to create books that are beautifully crafted, biblically grounded, and worthy of being treasured for generations. While our journey begins with children's literature, the vision reaches far beyond a single genre. My hope is to publish works that inspire faith, cultivate wisdom, encourage stewardship of God's creation, and help readers of every age know Christ more deeply.
-</p>
-
-<p class="p" style="margin-top:12px;">
-As both an author and illustrator, I approach every project with the conviction that excellence is an act of worship. Every story, every brushstroke, and every word is prayerfully created with the hope of reflecting God's beauty, His truth, and His enduring love.
-</p>
-
-<p class="p" style="margin-top:12px;">
-These books are more than stories to me. They are an offering. My prayer is that parents, children, and readers of every age would close each book with a deeper appreciation for God's character, His creation, and the hope found in Christ.
-</p>
-
-<p class="p" style="margin-top:12px;">
-If someone finishes one of my books remembering only my name, then I have missed the point. But if they finish it seeing Christ more clearly, marveling at His creation, and longing to know Him more deeply, then the work has accomplished its purpose.
-</p>
-
-<p class="p" style="margin-top:20px; font-weight:600;">
-To God be all the glory.
-</p>
-
+<p class="author-eyebrow">✦ The heart behind the stories ✦</p>
+<h2 id="author-name">Sabrina C. Mansour</h2>
+<p class="author-role">Author · Illustrator · Founder of Mansour Press</p>
+<p class="author-lead">I never set out simply to write books.</p>
+<p class="author-text">I believe God uses stories to shape hearts, awaken wonder and remind us of His truth. My prayer is that every page points beyond itself and toward the One who wrote the greatest story of all.</p>
 </div>
-
-</div>
-
 </section>
 
+<section class="card author-section">
+<p class="author-kicker">Faith &amp; purpose</p>
+<h2>Why I Write</h2>
+<p>These books are more than stories to me. They are an offering. Whether through a gentle bedtime story, a work of discipleship or a book exploring the beauty of God's creation, my hope is that readers of every age discover more of His character, His love and the hope found in Christ.</p>
+<p>The <em>Little Light, Little Lamb</em> series is one way of planting those seeds in little hearts, inviting children and the people who love them to share moments of wonder, faith and connection.</p>
+</section>
+
+<div class="author-columns">
+<section class="card author-section">
+<p class="author-kicker">Truth · Beauty · Wonder</p>
+<h2>Creating as an Act of Worship</h2>
+<p>As both an author and illustrator, I approach each project with the conviction that excellence is an act of worship. Every story, every brushstroke and every word is prayerfully created with the hope of reflecting God's beauty, His truth and His enduring love.</p>
+</section>
+<section class="card author-section">
+<p class="author-kicker">Beyond the pages</p>
+<h2>Planting Seeds Together</h2>
+<p>Through storytimes, chapel visits and time spent with our local community, I have been blessed to share these stories beyond the pages of a book. I am grateful for every opportunity to encourage a reader and for the people already serving others through their own ministries.</p>
+</section>
 </div>
 
+<section class="card author-section">
+<p class="author-kicker">The vision</p>
+<h2>The Heart of Mansour Press</h2>
+<p>Mansour Press was founded to create beautifully crafted, biblically grounded books worthy of being treasured for generations. While our journey begins with children's literature, the vision reaches far beyond a single genre.</p>
+<p>My hope is to publish works that inspire faith, cultivate wisdom, encourage stewardship of God's creation and help readers of every age know Christ more deeply.</p>
+</section>
+
+<section class="author-reflection" aria-label="A personal reflection">
+<blockquote>“If someone finishes one of my books remembering only my name, then I have missed the point. But if they finish it seeing Christ more clearly, then the work has accomplished its purpose.”</blockquote>
+<p>To God be all the glory.</p>
+</section>
+
+<section class="card author-section author-connect">
+<h2>Let’s Keep Planting Seeds</h2>
+<p>Explore the stories, discover the ministry or get in touch about bringing a faith-filled storytime to your community.</p>
+<div class="author-links">
+<a class="cloud-link" href="books.html">Explore the Books</a>
+<a class="cloud-link" href="discover.html">Our Ministry</a>
+<a class="cloud-link" href="contact.html">Get in Touch</a>
+</div>
+</section>
+</div>
 </main>
 
 <footer class="footer">
