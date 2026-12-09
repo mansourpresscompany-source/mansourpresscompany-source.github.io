@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -5,17 +6,42 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Mansour Press | Christian Publishing House</title>
 <link rel="stylesheet" href="style.css" />
-  <meta name="description" content="Mansour Press is a Christian publishing house creating beautifully crafted books that inspire wonder, strengthen faith, and point readers toward the truth of God's Word.">
+<meta name="description" content="Mansour Press is a Christian publishing house creating beautifully crafted books that inspire wonder, strengthen faith, and point readers toward the truth of God's Word.">
+
+<style>
+.brand-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+}
+
+.brand-logo img {
+  display: block;
+  width: 420px;
+  max-width: 85vw;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 700px) {
+  .brand-logo img {
+    width: 300px;
+    max-width: 85vw;
+  }
+}
+</style>
+
 </head>
 <body>
-<!-- animated background layers -->
+
 <canvas id="sky" aria-hidden="true"></canvas>
 <canvas id="skyFx" aria-hidden="true"></canvas>
 
 <header class="topbar">
-<a class="brand" href="index.html" aria-label="Mansour Press Home">
-<span class="sparkle">✦</span>
-<span class="title">Mansour Press</span>
+
+<a class="brand brand-logo" href="index.html" aria-label="Mansour Press Home">
+  <img src="logo.jpg" alt="Mansour Press">
 </a>
 
 <nav class="nav" aria-label="Primary">
@@ -26,25 +52,39 @@
 <a class="cloud-link" href="mansour-press.html">Mansour Press</a>
 <a class="cloud-link" href="wonderfully-made.html">Wonderfully Made</a>
 </nav>
+
 </header>
 
 <main class="landing">
-<section class="hero-card" aria-label="Hero">
-<div class="kicker">MAJESTIC WONDER · GENTLE TRUTH · STORYBOOK FAITH</div>
 
-<h1 class="hero-title">Under Heaven’s sky,<br/>little hearts learn they are loved.</h1>
+<section class="hero-card" aria-label="Hero">
+
+<div class="kicker">
+MAJESTIC WONDER · GENTLE TRUTH · STORYBOOK FAITH
+</div>
+
+<h1 class="hero-title">
+Under Heaven’s sky,<br/>
+little hearts learn they are loved.
+</h1>
 
 <p class="hero-copy">
 Mansour Press creates beautifully crafted books that inspire wonder, strengthen faith, and point readers toward the truth of God's Word. From children's stories to future works for readers of all ages, every book is created with the hope of reflecting God's beauty, truth, and enduring love.
 </p>
-  <a href="books.html" class="hero-star" aria-label="Discover the Collection">
-    ✦
+
+<a href="books.html" class="hero-star" aria-label="Discover the Collection">
+✦
 </a>
+
 </section>
+
 </main>
 
-<footer class="footer">© 2026 Mansour Press — Made with wonder.</footer>
+<footer class="footer">
+© 2026 Mansour Press — Made with wonder.
+</footer>
 
 <script src="script.js"></script>
+
 </body>
 </html>
