@@ -4,76 +4,158 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
+
 <title>Mansour Press | Christian Publishing House</title>
-<link rel="stylesheet" href="style.css" />
+
 <meta name="description" content="Mansour Press is a Christian publishing house creating beautifully crafted books that inspire wonder, strengthen faith, and point readers toward the truth of God's Word.">
 
+<link rel="stylesheet" href="style.css" />
+
 <style>
-.brand-logo {
+
+/* ANIMATED GOLD MANSOUR PRESS LOGO */
+
+.brand.brand-logo {
   display: flex;
   justify-content: center;
   align-items: center;
+  width: min(540px, 92vw);
+  margin: 0 auto;
+  padding: 0;
   text-decoration: none;
+  background: transparent;
+}
+
+.brand-logo picture {
+  display: block;
+  width: 100%;
 }
 
 .brand-logo img {
   display: block;
-  width: 420px;
-  max-width: 85vw;
+  width: 100%;
   height: auto;
   object-fit: contain;
+  background: transparent;
+  border: none;
+  box-shadow: none;
 }
 
-@media (max-width: 700px) {
-  .brand-logo img {
-    width: 300px;
-    max-width: 85vw;
-  }
+/* HEADER SPACING */
+
+.topbar {
+  padding-top: 0;
+  gap: 14px;
 }
+
+/* MOBILE DISPLAY */
+
+@media (max-width: 700px) {
+
+  .brand.brand-logo {
+    width: min(390px, 94vw);
+  }
+
+  .topbar {
+    padding-top: 0;
+    gap: 10px;
+  }
+
+}
+
 </style>
 
 </head>
+
 <body>
+
+<!-- ANIMATED CELESTIAL BACKGROUND -->
 
 <canvas id="sky" aria-hidden="true"></canvas>
 <canvas id="skyFx" aria-hidden="true"></canvas>
 
 <header class="topbar">
 
-<a class="brand brand-logo" href="index.html" aria-label="Mansour Press Home">
-  <img src="logo.jpg" alt="Mansour Press">
+<!-- ORIGINAL ANIMATED GOLD LOGO -->
+
+<a class="brand brand-logo"
+   href="index.html"
+   aria-label="Mansour Press Home">
+
+  <picture>
+
+    <source
+      media="(prefers-reduced-motion: reduce)"
+      srcset="mansour-logo-original-star.png">
+
+    <img
+      src="mansour-logo-original-animated.png"
+      alt="Mansour Press — gold calligraphy with fountain pen and star"
+      width="840"
+      height="440"
+      fetchpriority="high">
+
+  </picture>
+
 </a>
 
+<!-- EXISTING NAVIGATION -->
+
 <nav class="nav" aria-label="Primary">
+
 <a class="cloud-link" href="books.html">Books</a>
+
 <a class="cloud-link" href="discover.html">Discover</a>
+
 <a class="cloud-link" href="author.html">Author</a>
+
 <a class="cloud-link" href="contact.html">Contact</a>
+
 <a class="cloud-link" href="mansour-press.html">Mansour Press</a>
+
 <a class="cloud-link" href="wonderfully-made.html">Wonderfully Made</a>
+
 </nav>
 
 </header>
+
+<!-- HOMEPAGE -->
 
 <main class="landing">
 
 <section class="hero-card" aria-label="Hero">
 
 <div class="kicker">
+
 MAJESTIC WONDER · GENTLE TRUTH · STORYBOOK FAITH
+
 </div>
 
 <h1 class="hero-title">
+
 Under Heaven’s sky,<br/>
 little hearts learn they are loved.
+
 </h1>
 
 <p class="hero-copy">
-Mansour Press creates beautifully crafted books that inspire wonder, strengthen faith, and point readers toward the truth of God's Word. From children's stories to future works for readers of all ages, every book is created with the hope of reflecting God's beauty, truth, and enduring love.
+
+Mansour Press creates beautifully crafted books that
+inspire wonder, strengthen faith, and point readers
+toward the truth of God's Word.
+
+From children's stories to future works for readers
+of all ages, every book is created with the hope of
+reflecting God's beauty, truth, and enduring love.
+
 </p>
 
-<a href="books.html" class="hero-star" aria-label="Discover the Collection">
+<a href="books.html"
+   class="hero-star"
+   aria-label="Discover the Collection">
+
 ✦
+
 </a>
 
 </section>
@@ -81,7 +163,9 @@ Mansour Press creates beautifully crafted books that inspire wonder, strengthen 
 </main>
 
 <footer class="footer">
+
 © 2026 Mansour Press — Made with wonder.
+
 </footer>
 
 <script src="script.js"></script>
