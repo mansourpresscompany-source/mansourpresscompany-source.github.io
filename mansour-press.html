@@ -303,6 +303,14 @@
 .mp-intro .mp-copy {color:#edf0f7;max-width:64ch}
 .mp-intro .mp-button {background:linear-gradient(180deg,#fff7df,#e8cf96);color:#513b17;border:1px solid #d2ae68}
 .mp-intro .mp-button:hover {background:#fff7df}
+
+/* Paid creative services */
+.mp-service-price {color:#886526 !important;font-size:22px !important;font-weight:700;margin:0 0 12px !important;}
+.mp-services-grid .mp-option {display:flex;flex-direction:column;}
+.mp-services-grid .mp-option h3 {font-size:21px;}
+.mp-service-actions {display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24px;}
+.mp-service-actions .mp-button:focus-visible {outline:3px solid #986c24;outline-offset:3px;}
+
 </style>
 </head>
 
@@ -367,6 +375,7 @@
     <a class="mp-button" href="#publish-with-us">
       Publish With Us
     </a>
+    <a class="mp-button" href="#publishing-services" style="margin:8px 4px 0;">Services &amp; Pricing</a>
   </div>
 
 </section>
@@ -523,6 +532,73 @@
     upon in writing before work begins.
   </p>
 
+</section>
+
+
+<!-- OPTIONAL PAID CREATIVE SERVICES -->
+<section class="card cloud mp-section" id="publishing-services" aria-labelledby="services-heading">
+  <div class="mp-kicker" style="text-align:left;margin-top:0;">From a seed to a story</div>
+  <h2 id="services-heading">Author &amp; Publishing Services</h2>
+  <p>Whether you are preparing your first children's book or seeking help with a specific step, Mansour Press offers personalized creative and self-publishing support rooted in faith, care and integrity.</p>
+  <p>Choose an individual service or request a tailored package. Initial inquiries are always free and carry no obligation.</p>
+  <div class="mp-grid mp-services-grid">
+    <article class="mp-option">
+      <div class="mp-small-star" aria-hidden="true">✦</div>
+      <h3>Author Consultation</h3>
+      <p class="mp-service-price">$75 / hour</p>
+      <p>One-on-one guidance on your manuscript, publishing options, creative direction and next steps.</p>
+    </article>
+    <article class="mp-option">
+      <div class="mp-small-star" aria-hidden="true">✦</div>
+      <h3>Manuscript Assessment</h3>
+      <p class="mp-service-price">$150</p>
+      <p>A written review of a children's picture book manuscript with feedback on structure, audience and development. Full editing is quoted separately.</p>
+    </article>
+    <article class="mp-option">
+      <div class="mp-small-star" aria-hidden="true">✦</div>
+      <h3>Children’s Book Cover Design</h3>
+      <p class="mp-service-price">$250–$400</p>
+      <p>Custom cover layout and typography prepared for your chosen print format. Newly commissioned illustration is quoted separately.</p>
+    </article>
+    <article class="mp-option">
+      <div class="mp-small-star" aria-hidden="true">✦</div>
+      <h3>Book Formatting</h3>
+      <p class="mp-service-price">$200–$400</p>
+      <p>Interior layout and print-ready formatting for an agreed book size, page count and format.</p>
+    </article>
+    <article class="mp-option">
+      <div class="mp-small-star" aria-hidden="true">✦</div>
+      <h3>KDP &amp; IngramSpark Setup Assistance</h3>
+      <p class="mp-service-price">$350–$500</p>
+      <p>Guidance with title setup, metadata, file submission and distribution settings in your own publishing accounts.</p>
+    </article>
+    <article class="mp-option">
+      <div class="mp-small-star" aria-hidden="true">✦</div>
+      <h3>Author Website Design</h3>
+      <p class="mp-service-price">$500–$800</p>
+      <p>A simple author website presenting your biography, books, purchase links and contact information. Domain and hosting costs are separate.</p>
+    </article>
+    <article class="mp-option">
+      <div class="mp-small-star" aria-hidden="true">✦</div>
+      <h3>Comprehensive Publishing Assistance</h3>
+      <p class="mp-service-price">$1,500–$3,000</p>
+      <p>A tailored self-publishing service package combining agreed manuscript guidance, design, formatting and platform setup. You retain control of your publishing accounts.</p>
+    </article>
+    <article class="mp-option">
+      <div class="mp-small-star" aria-hidden="true">✦</div>
+      <h3>Illustration Services</h3>
+      <p class="mp-service-price">Custom quote</p>
+      <p>Personalized artwork priced according to the number of illustrations, complexity, medium and agreed usage rights.</p>
+    </article>
+  </div>
+  <hr class="mp-divider">
+  <h3>Transparent Pricing &amp; Creative Partnerships</h3>
+  <p>These are introductory rates in USD for typical project scopes. Final pricing, deliverables, timelines, revision allowances, payment terms and applicable rights are agreed in writing before work begins. Printing, ISBNs, proofs, platform fees, hosting and other third-party expenses are not included unless expressly stated in your proposal.</p>
+  <p class="mp-note">Paid services are optional and separate from consideration for publication under the Mansour Press imprint. Purchasing a service does not guarantee a publishing contract, retail placement or book sales. Publisher-funded arrangements remain available for selected manuscripts under separately agreed terms.</p>
+  <div class="mp-service-actions">
+    <a class="mp-button" href="#inquire">Request a Personalized Quote</a>
+    <a href="mailto:mansourpresscompany@gmail.com">Ask a Question</a>
+  </div>
 </section>
 
 <!-- PRINTING AND DISTRIBUTION -->
@@ -1013,6 +1089,13 @@
         <option>Publishing and Illustration</option>
         <option>Illustration Only</option>
         <option>Self-Publishing Assistance</option>
+        <option>Author Consultation</option>
+        <option>Manuscript Assessment</option>
+        <option>Children's Book Cover Design</option>
+        <option>Book Formatting</option>
+        <option>KDP and IngramSpark Setup Assistance</option>
+        <option>Author Website Design</option>
+        <option>Comprehensive Publishing Assistance</option>
         <option>I'm Not Sure Yet</option>
 
       </select>
@@ -1040,7 +1123,7 @@
 
       <textarea id="message"
                 name="message"
-                placeholder="Share your inspiration, intended readers, manuscript progress and any questions you have."
+                placeholder="Share your inspiration, manuscript progress, desired services, project goals and any questions you have."
                 required></textarea>
 
     </div>
