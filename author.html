@@ -32,6 +32,13 @@
 .author-links {display:flex;flex-wrap:wrap;justify-content:center;gap:20px;margin:26px 0 6px}
 .author-links .cloud-link {font-size:16px;min-height:48px;font-weight:600;text-align:center}
 @media(max-width:700px){.author-intro,.author-columns{grid-template-columns:1fr}.author-intro{text-align:center}.author-portrait img{max-width:320px}.author-links{gap:18px}.author-section p,.author-intro .author-text{font-size:17px}}
+
+.author-editorial{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);align-items:center;gap:clamp(20px,4vw,40px)}
+.author-editorial figure{margin:0;min-width:0}
+.author-editorial figure img{display:block;width:100%;height:auto;border:1px solid #d9bd82;border-radius:18px}
+.author-editorial-garden{grid-template-columns:minmax(0,1.4fr) minmax(0,.65fr)}
+.author-editorial-garden figure{max-width:280px;justify-self:center}
+@media(max-width:700px){.author-editorial,.author-editorial-garden{grid-template-columns:1fr}.author-editorial-garden figure{max-width:320px}}
 </style>
 </head>
 
@@ -76,25 +83,30 @@
 </div>
 </section>
 
-<section class="card author-section">
+<section class="card author-section author-editorial">
+<div>
 <p class="author-kicker">Faith &amp; purpose</p>
 <h2>Why I Write</h2>
 <p>These books are more than stories to me. They are an offering. Whether through a gentle bedtime story, a work of discipleship or a book exploring the beauty of God's creation, my hope is that readers of every age discover more of His character, His love and the hope found in Christ.</p>
 <p>The <em>Little Light, Little Lamb</em> series is one way of planting those seeds in little hearts, inviting children and the people who love them to share moments of wonder, faith and connection.</p>
+</div>
+<figure><img src="mansour-little-lamb-prays.webp" width="1160" height="773" alt="Open Little Lamb book showing a prayer and watercolor illustration against the setting sun" loading="lazy"></figure>
 </section>
 
-<div class="author-columns">
-<section class="card author-section">
+<section class="card author-section author-editorial author-editorial-garden">
+<div>
 <p class="author-kicker">Truth · Beauty · Wonder</p>
 <h2>Creating as an Act of Worship</h2>
 <p>As both an author and illustrator, I approach each project with the conviction that excellence is an act of worship. Every story, every brushstroke and every word is prayerfully created with the hope of reflecting God's beauty, His truth and His enduring love.</p>
+</div>
+<figure><img src="mansour-author-garden.webp" width="800" height="1200" alt="Sabrina seated in a white lace dress reading Good Night, Little Lamb on a blanket in the garden" loading="lazy"></figure>
 </section>
+<div class="author-columns">
 <section class="card author-section">
 <p class="author-kicker">Beyond the pages</p>
 <h2>Planting Seeds Together</h2>
 <p>Through storytimes, chapel visits and time spent with our local community, I have been blessed to share these stories beyond the pages of a book. I am grateful for every opportunity to encourage a reader and for the people already serving others through their own ministries.</p>
 </section>
-</div>
 
 <section class="card author-section">
 <p class="author-kicker">The vision</p>
@@ -102,6 +114,7 @@
 <p>Mansour Press was founded to create beautifully crafted, biblically grounded books worthy of being treasured for generations. While our journey begins with children's literature, the vision reaches far beyond a single genre.</p>
 <p>My hope is to publish works that inspire faith, cultivate wisdom, encourage stewardship of God's creation and help readers of every age know Christ more deeply.</p>
 </section>
+</div>
 
 <section class="author-reflection" aria-label="A personal reflection">
 <blockquote>“If someone finishes one of my books remembering only my name, then I have missed the point. But if they finish it seeing Christ more clearly, then the work has accomplished its purpose.”</blockquote>
